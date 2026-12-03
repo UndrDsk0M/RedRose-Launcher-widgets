@@ -124,3 +124,32 @@ limited to 24 KiB. Selecting a clock stores its validated document separately fo
 home and lock screens, so it works offline after restart. Unselected clocks are
 fetched again on demand. Browsing again and selecting an updated design applies
 the update; existing saved selections are not silently changed.
+
+### Glass clock renderer · newer app builds
+
+The glass renderer is not supported by the 1.0.4 reader. Older builds skip this
+clock document and keep the compatible font-based designs available.
+
+```json
+{
+  "schemaVersion": 1,
+  "type": "clock",
+  "id": "floating-glass",
+  "name": "Floating Glass",
+  "renderer": "glass",
+  "background": false,
+  "large": true
+}
+```
+
+`renderer` defaults to `text` for the six 1.0.4 designs. New builds also accept
+`glass`, using the glass clock drawing code shipped inside the app.
+For `glass`, `background` is an optional boolean (default true). Setting it false
+removes the background panel, its border and full-panel backdrop blur while
+preserving the translucent segmented digits and their highlights/glow.
+Glass clocks always reserve the large-clock area and use the normal confirmation.
+
+Glass documents allow only `schemaVersion`, `type`, `id`, `name`, `renderer`,
+`background`, and `large`. Text typography/layout/color fields are not accepted
+for glass clocks. `background` is not accepted for text clocks. Unknown renderers
+or fields are rejected. The renderer cannot download or execute code.

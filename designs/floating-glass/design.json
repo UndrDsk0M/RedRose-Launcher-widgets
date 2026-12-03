@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "clock",
+  "id": "floating-glass",
+  "name": "Floating Glass",
+  "renderer": "glass",
+  "background": false,
+  "large": true
+}

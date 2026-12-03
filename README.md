@@ -52,6 +52,22 @@ identical, adjust supported fields, and commit to main. Existing selections stay
 saved; browse and select again to apply changes to a published clock. New clock
 rendering features require an app update; these six use the shipped 1.0.4 reader.
 
+## Floating Glass · requires a newer app build
+
+[Floating Glass](designs/floating-glass/design.json) keeps the existing glass
+clock's seven-segment numerals, highlights and soft glow, with **no background
+panel, border, or full-panel backdrop blur**. Its image below has a transparent
+background; the launcher wallpaper shows through behind the digits.
+
+<img src="designs/floating-glass/preview.png" width="450" alt="Floating Glass: glass numerals without a background panel">
+
+This design uses the new `glass` clock renderer. **The published 1.0.4 (8) app
+cannot render it and safely skips it.** Renderer support is prepared in the app
+source for the next build. The six font-based clocks above continue to work in
+1.0.4. After installing a build with glass clock rendering, browse GitHub clocks
+and select **Floating Glass**. No scripts, fonts or images are downloaded by the
+app for this clock; the preview image is documentation only.
+
 ## Publish a new widget design
 
 1. Copy a starter `designs/<id>/design.json` into a new folder. Use a stable, unique
