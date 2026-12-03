@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "clear-battery",
+  "sources": [
+    "battery"
+  ],
+  "style": {
+    "primary": "#F3F3F3",
+    "secondary": "#88FFFFFF",
+    "accent": "#E6FFFFFF",
+    "fontFamily": "system",
+    "fontWeight": 300,
+    "padding": 22,
+    "radius": 28,
+    "blur": 22,
+    "opacity": 0.08
+  },
+  "layout": {
+    "type": "column",
+    "children": [
+      {
+        "type": "text",
+        "text": "Battery",
+        "size": 12,
+        "flex": 1,
+        "color": "secondary"
+      },
+      {
+        "type": "text",
+        "binding": "battery.level",
+        "size": 44,
+        "flex": 3,
+        "color": "primary"
+      },
+      {
+        "type": "text",
+        "binding": "battery.status",
+        "size": 11,
+        "flex": 1,
+        "color": "secondary"
+      },
+      {
+        "type": "chart",
+        "source": "battery",
+        "flex": 4
+      }
+    ],
+    "flex": 1
+  },
+  "assets": {
+    "mist": {
+      "path": "assets/mist.png",
+      "sha256": "5787571840e57d80e31673fc8491b390528bf7bcd6b086f564f5548d877cb647"
+    }
+  },
+  "background": "mist"
+}

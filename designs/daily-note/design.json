@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-note",
+  "sources": [
+    "note"
+  ],
+  "style": {
+    "primary": "#F3F3F3",
+    "secondary": "#88FFFFFF",
+    "accent": "#E6FFFFFF",
+    "fontFamily": "serif",
+    "fontWeight": 300,
+    "padding": 22,
+    "radius": 28,
+    "blur": 22,
+    "opacity": 0.08
+  },
+  "layout": {
+    "type": "column",
+    "children": [
+      {
+        "type": "text",
+        "text": "Note",
+        "size": 12,
+        "flex": 1,
+        "color": "secondary"
+      },
+      {
+        "type": "text",
+        "binding": "note.text",
+        "size": 25,
+        "flex": 6,
+        "color": "primary",
+        "action": "note"
+      }
+    ],
+    "flex": 1
+  },
+  "assets": {}
+}

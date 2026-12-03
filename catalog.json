@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "designs": [
+    {
+      "id": "clear-battery",
+      "name": "Clear Battery",
+      "description": "A quiet battery metric and a fine history line.",
+      "version": 1,
+      "minRenderer": 1,
+      "design": {
+        "path": "designs/clear-battery/design.json",
+        "sha256": "0410e9568115505456bfed18db60d9561833b0d840b0fa45db7a711dd57a2534"
+      },
+      "preview": {
+        "path": "designs/clear-battery/preview.png",
+        "sha256": "ff7a66e6408ce67147e94de9650210e76b3ae1f97f58313f5e1f27589e5e3ea0"
+      }
+    },
+    {
+      "id": "week-bars",
+      "name": "Week Bars",
+      "description": "Seven days of actual app activity. Usage Access is optional.",
+      "version": 1,
+      "minRenderer": 1,
+      "design": {
+        "path": "designs/week-bars/design.json",
+        "sha256": "317588f08ab3362ec5fdf6e56d48332ba672fef464797ce2a8e9e8d3d661aef1"
+      },
+      "preview": {
+        "path": "designs/week-bars/preview.png",
+        "sha256": "9e864d34f0fc7697e2c0c6bf419a849a417069e186ac205348c3bf7828ab1dc9"
+      }
+    },
+    {
+      "id": "quiet-storage",
+      "name": "Quiet Storage",
+      "description": "A slim storage ring with room to breathe.",
+      "version": 1,
+      "minRenderer": 1,
+      "design": {
+        "path": "designs/quiet-storage/design.json",
+        "sha256": "45ba3cfa78cea25b347fb445d62d363642aeac27c9c6a8411fbac5600caad1f4"
+      },
+      "preview": {
+        "path": "designs/quiet-storage/preview.png",
+        "sha256": "9b0bac96e16665ae78f77453a92da5c7a4b5f68e6426ea498ba5fb48d3b301a1"
+      }
+    },
+    {
+      "id": "memory-frame",
+      "name": "Memory Frame",
+      "description": "Your selected photos in a simple glass frame. Tap to manage.",
+      "version": 1,
+      "minRenderer": 1,
+      "design": {
+        "path": "designs/memory-frame/design.json",
+        "sha256": "97ba0970008dbd4d6b41a7570c9b24f4820514f5bc7abe9f56b07963f13bae46"
+      },
+      "preview": {
+        "path": "designs/memory-frame/preview.png",
+        "sha256": "1b2c3650fbc0399852f5b87509bee5ca96d47a280b8a6c829d18a2c1e34a5863"
+      }
+    },
+    {
+      "id": "daily-note",
+      "name": "Daily Note",
+      "description": "A serif note card. Tap the text to edit your saved note.",
+      "version": 1,
+      "minRenderer": 1,
+      "design": {
+        "path": "designs/daily-note/design.json",
+        "sha256": "109076df0a7cea2716f8dfca975d2dc411d0b83a0dfad962d99e567426184460"
+      },
+      "preview": {
+        "path": "designs/daily-note/preview.png",
+        "sha256": "62922d60b96e0bc7d36c7b353cba1b69d29306198bea8b44e5ab8c45934a6bd2"
+      }
+    },
+    {
+      "id": "date-card",
+      "name": "Date Card",
+      "description": "Today, set in large serif typography. Tap to open the calendar.",
+      "version": 1,
+      "minRenderer": 1,
+      "design": {
+        "path": "designs/date-card/design.json",
+        "sha256": "40c962a051dd0455489d696efbd1ba146256eedbf4528d5c26d27f6b25f53451"
+      },
+      "preview": {
+        "path": "designs/date-card/preview.png",
+        "sha256": "01ad5a7eaa8dd6612e719111e62694ce1b363c6d6af475798e2283f9be355a13"
+      }
+    }
+  ]
+}
