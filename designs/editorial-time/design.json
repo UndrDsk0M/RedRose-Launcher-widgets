@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "clock",
+  "id": "editorial-time",
+  "name": "Editorial Time",
+  "fontFamily": "serif",
+  "fontSize": 72,
+  "fontWeight": 400,
+  "italic": true,
+  "letterSpacing": -2,
+  "layout": "inline",
+  "large": true
+}

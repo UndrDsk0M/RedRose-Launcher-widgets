@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "clock",
+  "id": "terminal-time",
+  "name": "Terminal Time",
+  "fontFamily": "mono",
+  "fontSize": 50,
+  "fontWeight": 400,
+  "letterSpacing": 3,
+  "layout": "inline",
+  "large": false,
+  "color": "#A7E0BC"
+}

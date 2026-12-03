@@ -1,4 +1,4 @@
-# RedRose Launcher · Widget catalog
+# RedRose · Widget and clock designs
 
 Data-only designs for RedRose Launcher. The app downloads JSON and raster assets,
 validates them, and caches installed designs for offline use. It never downloads
@@ -25,7 +25,34 @@ need a normal Play Store app update first.
 | [Daily Note](designs/daily-note/design.json) | <img src="designs/daily-note/preview.png" width="225" alt="Daily Note preview"> |
 | [Date Card](designs/date-card/design.json) | <img src="designs/date-card/preview.png" width="225" alt="Date Card preview"> |
 
-## Publish a new design
+## Clock styles · RedRose 1.0.4 and newer
+
+Open **Settings → Appearance → Home/Lock screen clock → Browse GitHub clocks**,
+or hold the dashboard clock to open the same picker. Select a design to save it
+for that screen. A selected clock works offline after restart. Large clocks use
+the existing confirmation before fading the dashboard widget area.
+
+| Clock | Appearance | Size |
+| --- | --- | --- |
+| [Midnight Stack](designs/midnight-stack/design.json) | Bold rounded white numerals, stacked hours and minutes | Large |
+| [Aurora Stack](designs/aurora-stack/design.json) | Light mint numerals, stacked hours and minutes | Large |
+| [Editorial Time](designs/editorial-time/design.json) | Large italic serif, matching the current theme | Large |
+| [Terminal Time](designs/terminal-time/design.json) | Spaced green monospace numerals | Small |
+| [Amber Time](designs/amber-time/design.json) | Thin amber numerals with open spacing | Large |
+| [Quiet Serif](designs/quiet-serif/design.json) | Compact serif numerals, matching the current theme | Small |
+
+Clock documents use their own [clock format](FORMAT.md#clock-designs).
+They live in `designs/<id>/design.json` on **main** and are discovered directly
+from that directory. **Do not add clocks to `catalog.json`**, which is reserved
+for dashboard widgets. Previews are rendered live by the app; no images or fonts
+are downloaded. Each clock document is less than 1 KiB.
+
+To add another clock, copy a clock folder, keep the folder name and JSON `id`
+identical, adjust supported fields, and commit to main. Existing selections stay
+saved; browse and select again to apply changes to a published clock. New clock
+rendering features require an app update; these six use the shipped 1.0.4 reader.
+
+## Publish a new widget design
 
 1. Copy a starter `designs/<id>/design.json` into a new folder. Use a stable, unique
    lowercase ID such as `soft-battery`, and make its JSON `id` match.

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "clock",
+  "id": "midnight-stack",
+  "name": "Midnight Stack",
+  "fontFamily": "rounded",
+  "fontSize": 92,
+  "fontWeight": 700,
+  "letterSpacing": -4,
+  "layout": "stacked",
+  "large": true,
+  "color": "#F5F5F7"
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "clock",
+  "id": "quiet-serif",
+  "name": "Quiet Serif",
+  "fontFamily": "serif",
+  "fontSize": 52,
+  "fontWeight": 400,
+  "letterSpacing": 1,
+  "layout": "inline",
+  "large": false
+}

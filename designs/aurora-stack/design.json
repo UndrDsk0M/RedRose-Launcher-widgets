@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "clock",
+  "id": "aurora-stack",
+  "name": "Aurora Stack",
+  "fontFamily": "system",
+  "fontSize": 80,
+  "fontWeight": 300,
+  "letterSpacing": -3,
+  "layout": "stacked",
+  "large": true,
+  "color": "#CEF8E8"
+}

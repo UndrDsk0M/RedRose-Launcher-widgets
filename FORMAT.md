@@ -75,3 +75,52 @@ Asset IDs use the same slug format as design IDs. Only PNG/JPEG/WebP are accepte
 Paths cannot contain empty segments, dot-prefixed segments, percent escapes,
 absolute paths, query strings or URLs. Images and previews are checked for size,
 dimensions and checksum before use. No downloaded content is executable.
+
+## Clock designs
+
+Clock designs are separate from the widget renderer above. Supported by RedRose
+1.0.4 and newer, they are discovered from `designs/<id>/design.json` on main.
+Do not add them to the widget `catalog.json`. Required fields:
+
+```json
+{
+  "schemaVersion": 1,
+  "type": "clock",
+  "id": "quiet-serif",
+  "name": "Quiet Serif",
+  "fontFamily": "serif",
+  "fontSize": 52,
+  "fontWeight": 400,
+  "letterSpacing": 1,
+  "layout": "inline",
+  "large": false
+}
+```
+
+The ID must match the folder: a lowercase letter followed by lowercase letters,
+digits or hyphens, at most 64 characters. Name must be nonempty, at most 64
+characters. Unknown clock fields are rejected.
+
+| Optional field | Values | Default |
+| --- | --- | --- |
+| fontFamily | system, rounded, serif, mono | system |
+| fontSize | 24–96 | 54 |
+| fontWeight | integer 300, 400, 500, 600, 700, 800, 900 | 400 |
+| italic | boolean | false |
+| letterSpacing | -6–12 | -2 |
+| color | #RRGGBB | current theme text |
+| layout | inline, stacked | inline |
+| large | boolean | false |
+
+Use `large: true` for large or stacked clocks so the app reserves dashboard space.
+The launcher supplies live 24-hour time. Fonts are bundled or system fonts.
+Clock documents contain only these fields: no `sources`, `style`, `layout` node
+trees, assets, images, scripts, expressions, downloadable fonts, or URLs. The
+`layout` value for a clock is the string `inline` or `stacked`.
+
+Clock directory loading is explicit, limited to 128 entries / 256 KiB, and uses
+four concurrent downloads with a 15-second limit per request. Each design is
+limited to 24 KiB. Selecting a clock stores its validated document separately for
+home and lock screens, so it works offline after restart. Unselected clocks are
+fetched again on demand. Browsing again and selecting an updated design applies
+the update; existing saved selections are not silently changed.

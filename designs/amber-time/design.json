@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "clock",
+  "id": "amber-time",
+  "name": "Amber Time",
+  "fontFamily": "system",
+  "fontSize": 64,
+  "fontWeight": 300,
+  "letterSpacing": 2,
+  "layout": "inline",
+  "large": true,
+  "color": "#FFD28A"
+}
