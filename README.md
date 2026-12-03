@@ -16,6 +16,14 @@ need a normal Play Store app update first.
 
 ## Starter designs
 
+**[Browse the expanded widget collection →](COLLECTION.md)** 54 more designs for
+RedRose 1.0.4 (8): battery, activity, storage, notes, calendar, photos and combined
+cards. The catalog now contains the maximum 60 entries supported by renderer 1.
+Each addition includes an illustrative preview. Install up to 24 designs at once.
+
+Contributors can run `python3 tools/validate.py` before publishing; see
+[collection tooling](tools/README.md) for generation and preview details.
+
 | Design | Preview |
 | --- | --- |
 | [Clear Battery](designs/clear-battery/design.json) | <img src="designs/clear-battery/preview.png" width="225" alt="Clear Battery preview"> |

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "memory-and-space",
+  "sources": [
+    "photos",
+    "storage"
+  ],
+  "style": {
+    "primary": "#FFF0F2",
+    "secondary": "#D8B7C0",
+    "accent": "#F5A8BB",
+    "fontFamily": "serif",
+    "fontWeight": 400,
+    "padding": 20,
+    "radius": 24,
+    "blur": 18,
+    "opacity": 0.09
+  },
+  "layout": {
+    "type": "row",
+    "children": [
+      {
+        "type": "image",
+        "source": "photos",
+        "action": "photos",
+        "flex": 4
+      },
+      {
+        "type": "spacer",
+        "flex": 1
+      },
+      {
+        "type": "column",
+        "children": [
+          {
+            "type": "text",
+            "text": "STORAGE",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "ring",
+            "source": "storage",
+            "flex": 5
+          },
+          {
+            "type": "text",
+            "binding": "storage.free",
+            "size": 15,
+            "flex": 1,
+            "color": "accent",
+            "align": "left",
+            "weight": 400
+          }
+        ],
+        "flex": 4
+      }
+    ],
+    "flex": 1
+  }
+}

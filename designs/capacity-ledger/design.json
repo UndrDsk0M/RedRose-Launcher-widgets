@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "capacity-ledger",
+  "sources": [
+    "storage"
+  ],
+  "style": {
+    "primary": "#F4F4F2",
+    "secondary": "#BABAB6",
+    "accent": "#DEDFD7",
+    "fontFamily": "mono",
+    "fontWeight": 400,
+    "padding": 20,
+    "radius": 24,
+    "blur": 18,
+    "opacity": 0.09
+  },
+  "layout": {
+    "type": "column",
+    "children": [
+      {
+        "type": "text",
+        "text": "DEVICE / STORAGE",
+        "size": 12,
+        "flex": 1,
+        "color": "secondary",
+        "align": "left",
+        "weight": 400
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "text",
+            "text": "Free",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "binding": "storage.free",
+            "size": 28,
+            "flex": 3,
+            "color": "primary",
+            "align": "right",
+            "weight": 400
+          }
+        ],
+        "flex": 3
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "text",
+            "text": "Used",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "binding": "storage.used",
+            "size": 18,
+            "flex": 1,
+            "color": "accent",
+            "align": "right",
+            "weight": 400
+          }
+        ],
+        "flex": 2
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "text",
+            "text": "Total",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "binding": "storage.total",
+            "size": 16,
+            "flex": 1,
+            "color": "primary",
+            "align": "right",
+            "weight": 400
+          }
+        ],
+        "flex": 2
+      }
+    ],
+    "flex": 1
+  }
+}

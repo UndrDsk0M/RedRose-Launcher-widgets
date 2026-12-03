@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "charge-ledger",
+  "sources": [
+    "battery"
+  ],
+  "style": {
+    "primary": "#FFF5E2",
+    "secondary": "#D2BE9A",
+    "accent": "#F3BD69",
+    "fontFamily": "mono",
+    "fontWeight": 400,
+    "padding": 20,
+    "radius": 24,
+    "blur": 18,
+    "opacity": 0.09
+  },
+  "layout": {
+    "type": "row",
+    "children": [
+      {
+        "type": "column",
+        "children": [
+          {
+            "type": "text",
+            "text": "POWER",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "binding": "battery.level",
+            "size": 48,
+            "flex": 5,
+            "color": "primary",
+            "align": "left",
+            "weight": 400
+          }
+        ],
+        "flex": 1
+      },
+      {
+        "type": "spacer",
+        "flex": 1
+      },
+      {
+        "type": "column",
+        "children": [
+          {
+            "type": "text",
+            "text": "STATE",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "binding": "battery.status",
+            "size": 16,
+            "flex": 3,
+            "color": "accent",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "text": "Tap to refresh",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400,
+            "action": "refresh"
+          }
+        ],
+        "flex": 1
+      }
+    ],
+    "flex": 1
+  }
+}

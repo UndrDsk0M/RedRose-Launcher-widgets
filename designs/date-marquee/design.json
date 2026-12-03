@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "date-marquee",
+  "sources": [
+    "calendar"
+  ],
+  "style": {
+    "primary": "#EDF7FF",
+    "secondary": "#A8BECE",
+    "accent": "#94D4F5",
+    "fontFamily": "system",
+    "fontWeight": 400,
+    "padding": 20,
+    "radius": 24,
+    "blur": 18,
+    "opacity": 0.09
+  },
+  "layout": {
+    "type": "column",
+    "children": [
+      {
+        "type": "text",
+        "text": "TODAY",
+        "size": 12,
+        "flex": 1,
+        "color": "secondary",
+        "align": "center",
+        "weight": 400
+      },
+      {
+        "type": "text",
+        "binding": "date.label",
+        "size": 42,
+        "flex": 5,
+        "color": "primary",
+        "align": "center",
+        "weight": 400
+      },
+      {
+        "type": "text",
+        "text": "Open calendar",
+        "size": 12,
+        "flex": 1,
+        "color": "secondary",
+        "align": "center",
+        "weight": 400
+      }
+    ],
+    "flex": 1,
+    "action": "calendar"
+  }
+}

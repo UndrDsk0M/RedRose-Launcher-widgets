@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "date-ticket",
+  "sources": [
+    "calendar"
+  ],
+  "style": {
+    "primary": "#F4F4F2",
+    "secondary": "#BABAB6",
+    "accent": "#DEDFD7",
+    "fontFamily": "mono",
+    "fontWeight": 400,
+    "padding": 20,
+    "radius": 24,
+    "blur": 18,
+    "opacity": 0.09
+  },
+  "layout": {
+    "type": "column",
+    "children": [
+      {
+        "type": "text",
+        "text": "TODAY / LOCAL DATE",
+        "size": 12,
+        "flex": 1,
+        "color": "secondary",
+        "align": "left",
+        "weight": 400
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "text",
+            "binding": "date.day",
+            "size": 56,
+            "flex": 2,
+            "color": "primary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "spacer",
+            "flex": 1
+          },
+          {
+            "type": "text",
+            "binding": "date.label",
+            "size": 24,
+            "flex": 5,
+            "color": "primary",
+            "align": "left",
+            "weight": 400
+          }
+        ],
+        "flex": 5
+      },
+      {
+        "type": "text",
+        "text": "View calendar",
+        "size": 12,
+        "flex": 1,
+        "color": "secondary",
+        "align": "left",
+        "weight": 400,
+        "action": "calendar"
+      }
+    ],
+    "flex": 1
+  }
+}

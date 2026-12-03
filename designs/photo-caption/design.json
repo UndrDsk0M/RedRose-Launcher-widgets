@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "photo-caption",
+  "sources": [
+    "photos"
+  ],
+  "style": {
+    "primary": "#FFF0F2",
+    "secondary": "#D8B7C0",
+    "accent": "#F5A8BB",
+    "fontFamily": "serif",
+    "fontWeight": 400,
+    "padding": 20,
+    "radius": 24,
+    "blur": 18,
+    "opacity": 0.09
+  },
+  "layout": {
+    "type": "row",
+    "children": [
+      {
+        "type": "image",
+        "source": "photos",
+        "action": "photos",
+        "flex": 5
+      },
+      {
+        "type": "spacer",
+        "flex": 1
+      },
+      {
+        "type": "column",
+        "children": [
+          {
+            "type": "text",
+            "text": "A MOMENT",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "text": "Worth keeping",
+            "size": 23,
+            "flex": 4,
+            "color": "primary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "text": "Choose photos",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400,
+            "action": "photos"
+          }
+        ],
+        "flex": 3
+      }
+    ],
+    "flex": 1
+  }
+}

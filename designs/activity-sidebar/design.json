@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "activity-sidebar",
+  "sources": [
+    "activity"
+  ],
+  "style": {
+    "primary": "#FFF0F2",
+    "secondary": "#D8B7C0",
+    "accent": "#F5A8BB",
+    "fontFamily": "serif",
+    "fontWeight": 400,
+    "padding": 20,
+    "radius": 24,
+    "blur": 18,
+    "opacity": 0.09
+  },
+  "layout": {
+    "type": "row",
+    "children": [
+      {
+        "type": "chart",
+        "source": "activity",
+        "flex": 4
+      },
+      {
+        "type": "spacer",
+        "flex": 1
+      },
+      {
+        "type": "column",
+        "children": [
+          {
+            "type": "text",
+            "text": "TODAY",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "binding": "activity.today",
+            "size": 30,
+            "flex": 4,
+            "color": "primary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "text": "Screen time",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          }
+        ],
+        "flex": 3
+      }
+    ],
+    "flex": 1
+  }
+}

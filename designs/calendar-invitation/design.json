@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "calendar-invitation",
+  "sources": [
+    "calendar"
+  ],
+  "style": {
+    "primary": "#FFF5E2",
+    "secondary": "#D2BE9A",
+    "accent": "#F3BD69",
+    "fontFamily": "mono",
+    "fontWeight": 400,
+    "padding": 20,
+    "radius": 24,
+    "blur": 18,
+    "opacity": 0.09
+  },
+  "layout": {
+    "type": "column",
+    "children": [
+      {
+        "type": "text",
+        "binding": "date.label",
+        "size": 36,
+        "flex": 4,
+        "color": "primary",
+        "align": "left",
+        "weight": 400
+      },
+      {
+        "type": "spacer",
+        "flex": 1
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "text",
+            "text": "Calendar",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "text": "Tap to open",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "right",
+            "weight": 400
+          }
+        ],
+        "flex": 1
+      }
+    ],
+    "flex": 1,
+    "action": "calendar"
+  }
+}

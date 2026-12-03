@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "storage-dial",
+  "sources": [
+    "storage"
+  ],
+  "style": {
+    "primary": "#EDF7FF",
+    "secondary": "#A8BECE",
+    "accent": "#94D4F5",
+    "fontFamily": "system",
+    "fontWeight": 400,
+    "padding": 20,
+    "radius": 24,
+    "blur": 18,
+    "opacity": 0.09
+  },
+  "layout": {
+    "type": "row",
+    "children": [
+      {
+        "type": "ring",
+        "source": "storage",
+        "flex": 4
+      },
+      {
+        "type": "spacer",
+        "flex": 1
+      },
+      {
+        "type": "column",
+        "children": [
+          {
+            "type": "text",
+            "text": "FREE SPACE",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "binding": "storage.free",
+            "size": 28,
+            "flex": 3,
+            "color": "primary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "text": "TOTAL CAPACITY",
+            "size": 12,
+            "flex": 1,
+            "color": "secondary",
+            "align": "left",
+            "weight": 400
+          },
+          {
+            "type": "text",
+            "binding": "storage.total",
+            "size": 16,
+            "flex": 2,
+            "color": "accent",
+            "align": "left",
+            "weight": 400
+          }
+        ],
+        "flex": 4
+      }
+    ],
+    "flex": 1
+  }
+}
