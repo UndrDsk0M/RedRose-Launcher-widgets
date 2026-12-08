@@ -112,3 +112,6 @@ are the trust boundary. The app rejects unknown fields and unsupported nodes.
 Photos, notes and phone statistics are not sent to GitHub. GitHub receives ordinary
 request metadata when users browse or download designs.
 
+## License
+
+This project is licensed under the [MIT License](LICENSE).
