@@ -1,6 +1,6 @@
-"""Generate the 54 renderer-1 collection additions and illustrative previews.
+"""Generate the 42 renderer-1 collection additions and illustrative previews.
 
-Run once against the six-entry starter catalog. Safe to rerun: existing entries
+Run once against the five-entry starter catalog. Safe to rerun: existing entries
 are retained and matching collection entries are replaced deterministically.
 """
 import hashlib
@@ -23,7 +23,6 @@ def col(*children, **kw): return box('column',*children,**kw)
 def gap(flex=1): return {'type':'spacer','flex':flex}
 def chart(source, flex=4): return {'type':'chart','source':source,'flex':flex}
 def ring(flex=3): return {'type':'ring','source':'storage','flex':flex}
-def photo(flex=4): return {'type':'image','source':'photos','action':'photos','flex':flex}
 def metric(binding, size=36, flex=3, **kw): return t(binding,size,flex,'primary',**kw)
 def label(value, **kw): return t(value,**kw)
 
@@ -113,36 +112,18 @@ def dates():
     add('calendar-invitation','Calendar Invitation','An understated date card that opens the built-in calendar panel.', ['calendar'],
         col(metric('date.label',36,4),gap(),row(label('Calendar'),label('Tap to open',align='right')),action='calendar'),'amber','Calendar')
 
-def photos():
-    add('photo-gallery','Photo Gallery','A wide local photo with a small photo-management footer.', ['photos'],
-        col(photo(7),row(label('PHOTO MEMORY'),label('Manage',action='photos',align='right'))),'ice','Photos')
-    add('photo-caption','Photo Caption','Your local photo beside a short memory caption and manage action.', ['photos'],
-        row(photo(5),gap(),col(label('A MOMENT'),t('Worth keeping',23,4,'primary'),label('Choose photos',action='photos'),flex=3)),'rose','Photos')
-    add('photo-cinema','Photo Cinema','An edge-to-edge local photo within the card’s glass padding. Tap to manage.', ['photos'],photo(1),'chalk','Photos')
-    add('photo-postcard','Photo Postcard','A local photo with a serif title above and management action below.', ['photos'],
-        col(t('From your camera roll',16,1,'primary'),photo(6),label('Tap photo to manage',action='photos')),'lilac','Photos')
-    add('photo-bookend','Photo Bookend','A small title column frames your selected local photos.', ['photos'],
-        row(col(label('MEMORY'),gap(3),label('Manage',action='photos'),flex=2),gap(),photo(6)),'mint','Photos')
-    add('photo-shelf','Photo Shelf','A photo-first card with an amber caption and local photo controls.', ['photos'],
-        col(photo(6),row(t('Collected moments',17,3,'accent'),label('Manage',action='photos',align='right')),gap()),'amber','Photos')
-
 def combinations():
     specs=[
       ('day-and-note','Day and Note','calendar','note','rose'),
       ('day-and-charge','Day and Charge','calendar','battery','mint'),
       ('day-and-space','Day and Space','calendar','storage','ice'),
       ('day-and-usage','Day and Usage','calendar','activity','chalk'),
-      ('day-and-memory','Day and Memory','calendar','photos','lilac'),
       ('note-and-charge','Note and Charge','note','battery','amber'),
       ('note-and-space','Note and Space','note','storage','mint'),
       ('note-and-usage','Note and Usage','note','activity','rose'),
-      ('note-and-memory','Note and Memory','note','photos','ice'),
       ('power-and-space','Power and Space','battery','storage','chalk'),
       ('power-and-usage','Power and Usage','battery','activity','lilac'),
-      ('memory-and-power','Memory and Power','photos','battery','mint'),
       ('space-and-usage','Space and Usage','storage','activity','amber'),
-      ('memory-and-space','Memory and Space','photos','storage','rose'),
-      ('memory-and-usage','Memory and Usage','photos','activity','ice'),
     ]
     def panel(source):
         if source=='calendar': return col(label('TODAY'),metric('date.day',52,4),t('date.label',13,1,'accent'),action='calendar',flex=4)
@@ -150,9 +131,9 @@ def combinations():
         if source=='battery': return col(label('BATTERY'),metric('battery.level',34,3),label('battery.status'),chart('battery',2),flex=4)
         if source=='storage': return col(label('STORAGE'),ring(5),t('storage.free',15,1,'accent'),flex=4)
         if source=='activity': return col(label('SCREEN TIME'),metric('activity.today',26,2),chart('activity',4),flex=4)
-        return photo(4)
+        raise ValueError(source)
     for id,name,a,b,palette in specs:
-        desc={'calendar':'today’s date','note':'your local note','battery':'battery charge','storage':'storage capacity','activity':'screen usage','photos':'local photos'}
+        desc={'calendar':'today’s date','note':'your local note','battery':'battery charge','storage':'storage capacity','activity':'screen usage'}
         detail=f'{desc[a].capitalize()} and {desc[b]} in separate columns.'
         if 'activity' in (a,b): detail+=' Usage Access is optional.'
         add(id,name,detail,[a,b],row(panel(a),gap(),panel(b)),palette,'Pairs')
@@ -160,16 +141,14 @@ def combinations():
         col(t('date.label',18,2,'accent',action='calendar'),row(col(label('BATTERY'),metric('battery.level',32,4)),gap(),col(label('FREE SPACE'),metric('storage.free',28,4)),flex=5),label('Refresh readings',action='refresh')),'mint','Summaries')
     add('device-ledger','Device Ledger','Battery, free storage and today’s screen usage in three rows. Usage Access is optional.', ['battery','storage','activity'],
         col(label('DEVICE / SUMMARY'),row(label('Battery'),metric('battery.level',24,align='right'),flex=2),row(label('Free space'),metric('storage.free',24,align='right'),flex=2),row(label('Screen time'),metric('activity.today',24,align='right'),flex=2)),'chalk','Summaries')
-    add('memory-journal','Memory Journal','Your local photo beside today’s date and an editable shared note.', ['photos','calendar','note'],
-        row(photo(4),gap(),col(t('date.label',14,1,'accent',action='calendar'),metric('note.text',22,5,action='note'),label('Edit note',action='note'),flex=4)),'rose','Summaries')
 
 def write_json(path, value):
     path.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def main():
-    battery(); activity(); storage(); notes(); dates(); photos(); combinations()
-    assert len(ITEMS)==54
+    battery(); activity(); storage(); notes(); dates(); combinations()
+    assert len(ITEMS)==42
     catalog=json.loads((ROOT/'catalog.json').read_text())
     ids={d['id'] for _,_,d,_ in ITEMS}
     catalog['designs']=[e for e in catalog['designs'] if e['id'] not in ids]
@@ -183,19 +162,18 @@ def main():
     assert len(catalog['designs'])<=60
     write_json(ROOT/'catalog.json',catalog)
     lines=['# Widget collection','',
-      '54 additional dashboard designs for RedRose Launcher 1.0.4 (8), using renderer 1.',
-      'Together with the six starters, these fill the supported 60-entry catalog.',
+      '42 additional dashboard designs for RedRose Launcher 1.0.4 (8), using renderer 1.',
+      'The collection and five starter designs provide 47 dashboard widgets.',
       '', 'Open **Add widget → Widget catalog**, refresh, install, then **Add to dashboard**.',
       'The device caches at most 24 installed designs; choose the ones you use.', '',
       'Previews are illustrative renders using fictional values and a dark sample backdrop.',
       'The app supplies live values, wallpaper glass, bundled fonts and interaction behavior.',
-      'Photo previews show the empty-state placeholder; choose your own photos in the app.',
-      'All note designs edit the same local quick note; all photo designs share Photo Memory.',
+      'All note designs edit the same local quick note.',
       'Usage Access is optional. Without it, any design declaring activity shows the app’s',
       'Enable Usage Access control in place of the whole layout.',
       'Battery and storage show an em dash until data is available. Charts need recorded history.',
       'Calendar opens the existing calendar panel; no event or task feed is implied.',
-      'Editing notes/photos and opening calendar require an unlocked phone.', '',
+      'Editing notes and opening calendar require an unlocked phone.', '',
       'No clocks, network services, external fonts or new device capabilities are added.', '']
     for group in dict.fromkeys(item[3] for item in ITEMS):
         lines += [f'## {group}','','| Design | Details | Preview |','| --- | --- | --- |']
@@ -205,6 +183,6 @@ def main():
                 lines.append(f'| [{name}]({base}/design.json) | {desc} | <img src="{base}/preview.png" width="240" alt="{name} illustrative preview"> |')
         lines.append('')
     (ROOT/'COLLECTION.md').write_text('\n'.join(lines))
-    print('Generated 54 designs and previews; catalog has',len(catalog['designs']),'entries.')
+    print('Generated 42 designs and previews; catalog has',len(catalog['designs']),'entries.')
 
 if __name__=='__main__': main()

@@ -6,7 +6,7 @@ SHA-256 hashes, file budgets, and PNG dimensions. The app is the final validator
 The PNG-only image check deliberately fails for JPEG/WebP; extend it with a decoder
 before publishing those supported formats.
 
-`add_collection.py` records the 54 collection designs and generates their previews.
+`add_collection.py` records the 42 collection designs and generates their previews.
 It requires Pillow (`python3 -m pip install Pillow`) and Liberation fonts under
 `/usr/share/fonts/liberation/`. Run from any directory:
 
@@ -15,8 +15,8 @@ python3 tools/add_collection.py
 python3 tools/validate.py
 ```
 
-Only use this generator for this version-1 collection. It replaces these 54 IDs
-with their original definitions and leaves the six starter entries untouched.
+Only use this generator for this version-1 collection. It replaces these 42 IDs
+with their original definitions and leaves the five starter entries untouched.
 For a published update, edit the source definition, bump the catalog version and
 regenerate hashes; do not reset an installed design's version to 1. Preview pixels
 may differ across Pillow/font versions; always hash the exact committed output.

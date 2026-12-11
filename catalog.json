@@ -47,21 +47,6 @@
       }
     },
     {
-      "id": "memory-frame",
-      "name": "Memory Frame",
-      "description": "Your selected photos in a simple glass frame. Tap to manage.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/memory-frame/design.json",
-        "sha256": "97ba0970008dbd4d6b41a7570c9b24f4820514f5bc7abe9f56b07963f13bae46"
-      },
-      "preview": {
-        "path": "designs/memory-frame/preview.png",
-        "sha256": "1b2c3650fbc0399852f5b87509bee5ca96d47a280b8a6c829d18a2c1e34a5863"
-      }
-    },
-    {
       "id": "daily-note",
       "name": "Daily Note",
       "description": "A serif note card. Tap the text to edit your saved note.",
@@ -542,96 +527,6 @@
       }
     },
     {
-      "id": "photo-gallery",
-      "name": "Photo Gallery",
-      "description": "A wide local photo with a small photo-management footer.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/photo-gallery/design.json",
-        "sha256": "da0508f0e1ed6160696aba980d6f5ec63b3afd4be4b1835765a884fd5f3ac72d"
-      },
-      "preview": {
-        "path": "designs/photo-gallery/preview.png",
-        "sha256": "7045f83a05a8b49605ff907567877b01641abf79ddefa40b57f5bb2045565dc2"
-      }
-    },
-    {
-      "id": "photo-caption",
-      "name": "Photo Caption",
-      "description": "Your local photo beside a short memory caption and manage action.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/photo-caption/design.json",
-        "sha256": "12795252c01a10273d999ba517199e5afcf07f02f5e2b5f27c49c24bf341ee3e"
-      },
-      "preview": {
-        "path": "designs/photo-caption/preview.png",
-        "sha256": "cc92105785deb8c5e1d724a2f1e2c3f6111cbc2834d59680b96c91b83e7096f8"
-      }
-    },
-    {
-      "id": "photo-cinema",
-      "name": "Photo Cinema",
-      "description": "An edge-to-edge local photo within the card’s glass padding. Tap to manage.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/photo-cinema/design.json",
-        "sha256": "516f90fc9000a0a398ae2e9e71a7e857137b631de8feb2f750054a4363ad9d96"
-      },
-      "preview": {
-        "path": "designs/photo-cinema/preview.png",
-        "sha256": "ebb7a96c026b88e41fc0633d95c337f41620f8405b1dd3c6a6132da191b9f317"
-      }
-    },
-    {
-      "id": "photo-postcard",
-      "name": "Photo Postcard",
-      "description": "A local photo with a serif title above and management action below.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/photo-postcard/design.json",
-        "sha256": "b3d9c07583c9c458d96e8abb550f5aad216b688cdee933607487630309834f77"
-      },
-      "preview": {
-        "path": "designs/photo-postcard/preview.png",
-        "sha256": "348968f00d41984c29dac56db7b507dead51c6bb59d96876c3e66340541ca5d3"
-      }
-    },
-    {
-      "id": "photo-bookend",
-      "name": "Photo Bookend",
-      "description": "A small title column frames your selected local photos.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/photo-bookend/design.json",
-        "sha256": "fb6dcc1be66e36dab4d1bfba64ee56a191387a77c4c8a9291c833716a42ec6e1"
-      },
-      "preview": {
-        "path": "designs/photo-bookend/preview.png",
-        "sha256": "7b3838e13a043d83ac8bbff4b8e22fe3b5427624def69e77ed1140ff15479b01"
-      }
-    },
-    {
-      "id": "photo-shelf",
-      "name": "Photo Shelf",
-      "description": "A photo-first card with an amber caption and local photo controls.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/photo-shelf/design.json",
-        "sha256": "790e929c98b9f0db9104c84181440f5efc22cd96a5743ebf71a357f4483cfc3c"
-      },
-      "preview": {
-        "path": "designs/photo-shelf/preview.png",
-        "sha256": "f3536d9605c175dc1a8eab85a9e016ba3c9b2a9e0c0e607b975a7d837e7ec5e3"
-      }
-    },
-    {
       "id": "day-and-note",
       "name": "Day and Note",
       "description": "Today’s date and your local note in separate columns.",
@@ -692,21 +587,6 @@
       }
     },
     {
-      "id": "day-and-memory",
-      "name": "Day and Memory",
-      "description": "Today’s date and local photos in separate columns.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/day-and-memory/design.json",
-        "sha256": "f18c96edd6e4b73fc5783f3f0e7d22856cb24dcbc4ed1ec19b5ed8ce06bd4034"
-      },
-      "preview": {
-        "path": "designs/day-and-memory/preview.png",
-        "sha256": "06d5d4791ef8baac11b93b138202face0f409886497ffe9409d260f943c8ca32"
-      }
-    },
-    {
       "id": "note-and-charge",
       "name": "Note and Charge",
       "description": "Your local note and battery charge in separate columns.",
@@ -752,21 +632,6 @@
       }
     },
     {
-      "id": "note-and-memory",
-      "name": "Note and Memory",
-      "description": "Your local note and local photos in separate columns.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/note-and-memory/design.json",
-        "sha256": "8da8d1e3abcaa2230be1589e964a87f7c833ca17d2b5c0a177d4fd13735c3009"
-      },
-      "preview": {
-        "path": "designs/note-and-memory/preview.png",
-        "sha256": "22b61c5c20ab1d646700918a11a2038919bfdaa43e37866fa8c21f4f975e0801"
-      }
-    },
-    {
       "id": "power-and-space",
       "name": "Power and Space",
       "description": "Battery charge and storage capacity in separate columns.",
@@ -797,21 +662,6 @@
       }
     },
     {
-      "id": "memory-and-power",
-      "name": "Memory and Power",
-      "description": "Local photos and battery charge in separate columns.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/memory-and-power/design.json",
-        "sha256": "ba6ead184fac86290637cda2b8a9f1dee4b03231d2f9450ba9c86178a58f2d9d"
-      },
-      "preview": {
-        "path": "designs/memory-and-power/preview.png",
-        "sha256": "b6ffb55afda7fbb4defa0063ec53bc0805deb7642d37b700285f425bbbec95dc"
-      }
-    },
-    {
       "id": "space-and-usage",
       "name": "Space and Usage",
       "description": "Storage capacity and screen usage in separate columns. Usage Access is optional.",
@@ -824,36 +674,6 @@
       "preview": {
         "path": "designs/space-and-usage/preview.png",
         "sha256": "efbb3100a6cb1f2e6e0565bfe59e513cb40044f0b802eb4df00ccd3b20af47b0"
-      }
-    },
-    {
-      "id": "memory-and-space",
-      "name": "Memory and Space",
-      "description": "Local photos and storage capacity in separate columns.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/memory-and-space/design.json",
-        "sha256": "3c4d8e36528d73e7e37c47d4e2e2e0814826fb45d6ef6e4a9860eb58701ecf22"
-      },
-      "preview": {
-        "path": "designs/memory-and-space/preview.png",
-        "sha256": "8b6fec7d24223fc441262513ea4551256983011e3d9ebc796d20b34abf1b915c"
-      }
-    },
-    {
-      "id": "memory-and-usage",
-      "name": "Memory and Usage",
-      "description": "Local photos and screen usage in separate columns. Usage Access is optional.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/memory-and-usage/design.json",
-        "sha256": "91b0a8a55cd60ceb6a13e2937c632e0dfa3718c8fae03fcf5d0c32a8f6497efa"
-      },
-      "preview": {
-        "path": "designs/memory-and-usage/preview.png",
-        "sha256": "0d6d94fb264fccf69825583935de50f76c83289a9a7aec152eecd2b8db572c35"
       }
     },
     {
@@ -884,21 +704,6 @@
       "preview": {
         "path": "designs/device-ledger/preview.png",
         "sha256": "23584a5af5fce02f7ae3b8ebd0700e0d31fdebfac586327489961f7583686d86"
-      }
-    },
-    {
-      "id": "memory-journal",
-      "name": "Memory Journal",
-      "description": "Your local photo beside today’s date and an editable shared note.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/memory-journal/design.json",
-        "sha256": "a9b8cab338c3eed8a58f8fc05a4f530ef4da4890cc0fd5575a53850ddffceb4f"
-      },
-      "preview": {
-        "path": "designs/memory-journal/preview.png",
-        "sha256": "9765eb5eb22cf5dc7bf77070b42ff45cdf73e16c2e93e79d2d550d2150ac0545"
       }
     }
   ]

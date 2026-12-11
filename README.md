@@ -16,9 +16,9 @@ need a normal Play Store app update first.
 
 ## Starter designs
 
-**[Browse the expanded widget collection →](COLLECTION.md)** 54 more designs for
-RedRose 1.0.4 (8): battery, activity, storage, notes, calendar, photos and combined
-cards. The catalog now contains the maximum 60 entries supported by renderer 1.
+**[Browse the expanded widget collection →](COLLECTION.md)** 42 more designs for
+RedRose 1.0.4 (8): battery, activity, storage, notes, calendar and combined
+cards. The catalog now contains 47 entries for renderer 1.
 Each addition includes an illustrative preview. Install up to 24 designs at once.
 
 Contributors can run `python3 tools/validate.py` before publishing; see
@@ -29,7 +29,6 @@ Contributors can run `python3 tools/validate.py` before publishing; see
 | [Clear Battery](designs/clear-battery/design.json) | <img src="designs/clear-battery/preview.png" width="225" alt="Clear Battery preview"> |
 | [Week Bars](designs/week-bars/design.json) | <img src="designs/week-bars/preview.png" width="225" alt="Week Bars preview"> |
 | [Quiet Storage](designs/quiet-storage/design.json) | <img src="designs/quiet-storage/preview.png" width="225" alt="Quiet Storage preview"> |
-| [Memory Frame](designs/memory-frame/design.json) | <img src="designs/memory-frame/preview.png" width="225" alt="Memory Frame preview"> |
 | [Daily Note](designs/daily-note/design.json) | <img src="designs/daily-note/preview.png" width="225" alt="Daily Note preview"> |
 | [Date Card](designs/date-card/design.json) | <img src="designs/date-card/preview.png" width="225" alt="Date Card preview"> |
 
