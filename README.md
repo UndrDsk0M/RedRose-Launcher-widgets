@@ -1,6 +1,6 @@
 # First-page widget review branch
 
-[Compare the 45 working widget designs](REVIEW.md). These candidates require Play edition renderer 2. The live catalog and clock collection are available on [main](https://github.com/UndrDsk0M/RedRose-Launcher-widgets/tree/main).
+[Compare the 42 working widget designs](REVIEW.md). These candidates require Play edition renderer 2. The live catalog and clock collection are available on [main](https://github.com/UndrDsk0M/RedRose-Launcher-widgets/tree/main).
 
 ## Clock styles · RedRose 1.0.4 and newer
 

@@ -1,20 +1,19 @@
 # Widget collection
 
-54 additional dashboard designs for RedRose Launcher 1.0.4 (8), using renderer 1.
-Together with the six starters, these fill the supported 60-entry catalog.
+42 additional dashboard designs for RedRose Launcher 1.0.4 (8), using renderer 1.
+The collection and five starter designs provide 47 dashboard widgets.
 
 Open **Add widget → Widget catalog**, refresh, install, then **Add to dashboard**.
 The device caches at most 24 installed designs; choose the ones you use.
 
 Previews are illustrative renders using fictional values and a dark sample backdrop.
 The app supplies live values, wallpaper glass, bundled fonts and interaction behavior.
-Photo previews show the empty-state placeholder; choose your own photos in the app.
-All note designs edit the same local quick note; all photo designs share Photo Memory.
+All note designs edit the same local quick note.
 Usage Access is optional. Without it, any design declaring activity shows the app’s
 Enable Usage Access control in place of the whole layout.
 Battery and storage show an em dash until data is available. Charts need recorded history.
 Calendar opens the existing calendar panel; no event or task feed is implied.
-Editing notes/photos and opening calendar require an unlocked phone.
+Editing notes and opening calendar require an unlocked phone.
 
 No clocks, network services, external fonts or new device capabilities are added.
 
@@ -73,17 +72,6 @@ No clocks, network services, external fonts or new device capabilities are added
 | [Date Corner](designs/date-corner/design.json) | A right-aligned date with a large day numeral below. | <img src="designs/date-corner/preview.png" width="240" alt="Date Corner illustrative preview"> |
 | [Calendar Invitation](designs/calendar-invitation/design.json) | An understated date card that opens the built-in calendar panel. | <img src="designs/calendar-invitation/preview.png" width="240" alt="Calendar Invitation illustrative preview"> |
 
-## Photos
-
-| Design | Details | Preview |
-| --- | --- | --- |
-| [Photo Gallery](designs/photo-gallery/design.json) | A wide local photo with a small photo-management footer. | <img src="designs/photo-gallery/preview.png" width="240" alt="Photo Gallery illustrative preview"> |
-| [Photo Caption](designs/photo-caption/design.json) | Your local photo beside a short memory caption and manage action. | <img src="designs/photo-caption/preview.png" width="240" alt="Photo Caption illustrative preview"> |
-| [Photo Cinema](designs/photo-cinema/design.json) | An edge-to-edge local photo within the card’s glass padding. Tap to manage. | <img src="designs/photo-cinema/preview.png" width="240" alt="Photo Cinema illustrative preview"> |
-| [Photo Postcard](designs/photo-postcard/design.json) | A local photo with a serif title above and management action below. | <img src="designs/photo-postcard/preview.png" width="240" alt="Photo Postcard illustrative preview"> |
-| [Photo Bookend](designs/photo-bookend/design.json) | A small title column frames your selected local photos. | <img src="designs/photo-bookend/preview.png" width="240" alt="Photo Bookend illustrative preview"> |
-| [Photo Shelf](designs/photo-shelf/design.json) | A photo-first card with an amber caption and local photo controls. | <img src="designs/photo-shelf/preview.png" width="240" alt="Photo Shelf illustrative preview"> |
-
 ## Pairs
 
 | Design | Details | Preview |
@@ -92,17 +80,12 @@ No clocks, network services, external fonts or new device capabilities are added
 | [Day and Charge](designs/day-and-charge/design.json) | Today’s date and battery charge in separate columns. | <img src="designs/day-and-charge/preview.png" width="240" alt="Day and Charge illustrative preview"> |
 | [Day and Space](designs/day-and-space/design.json) | Today’s date and storage capacity in separate columns. | <img src="designs/day-and-space/preview.png" width="240" alt="Day and Space illustrative preview"> |
 | [Day and Usage](designs/day-and-usage/design.json) | Today’s date and screen usage in separate columns. Usage Access is optional. | <img src="designs/day-and-usage/preview.png" width="240" alt="Day and Usage illustrative preview"> |
-| [Day and Memory](designs/day-and-memory/design.json) | Today’s date and local photos in separate columns. | <img src="designs/day-and-memory/preview.png" width="240" alt="Day and Memory illustrative preview"> |
 | [Note and Charge](designs/note-and-charge/design.json) | Your local note and battery charge in separate columns. | <img src="designs/note-and-charge/preview.png" width="240" alt="Note and Charge illustrative preview"> |
 | [Note and Space](designs/note-and-space/design.json) | Your local note and storage capacity in separate columns. | <img src="designs/note-and-space/preview.png" width="240" alt="Note and Space illustrative preview"> |
 | [Note and Usage](designs/note-and-usage/design.json) | Your local note and screen usage in separate columns. Usage Access is optional. | <img src="designs/note-and-usage/preview.png" width="240" alt="Note and Usage illustrative preview"> |
-| [Note and Memory](designs/note-and-memory/design.json) | Your local note and local photos in separate columns. | <img src="designs/note-and-memory/preview.png" width="240" alt="Note and Memory illustrative preview"> |
 | [Power and Space](designs/power-and-space/design.json) | Battery charge and storage capacity in separate columns. | <img src="designs/power-and-space/preview.png" width="240" alt="Power and Space illustrative preview"> |
 | [Power and Usage](designs/power-and-usage/design.json) | Battery charge and screen usage in separate columns. Usage Access is optional. | <img src="designs/power-and-usage/preview.png" width="240" alt="Power and Usage illustrative preview"> |
-| [Memory and Power](designs/memory-and-power/design.json) | Local photos and battery charge in separate columns. | <img src="designs/memory-and-power/preview.png" width="240" alt="Memory and Power illustrative preview"> |
 | [Space and Usage](designs/space-and-usage/design.json) | Storage capacity and screen usage in separate columns. Usage Access is optional. | <img src="designs/space-and-usage/preview.png" width="240" alt="Space and Usage illustrative preview"> |
-| [Memory and Space](designs/memory-and-space/design.json) | Local photos and storage capacity in separate columns. | <img src="designs/memory-and-space/preview.png" width="240" alt="Memory and Space illustrative preview"> |
-| [Memory and Usage](designs/memory-and-usage/design.json) | Local photos and screen usage in separate columns. Usage Access is optional. | <img src="designs/memory-and-usage/preview.png" width="240" alt="Memory and Usage illustrative preview"> |
 
 ## Summaries
 
@@ -110,4 +93,3 @@ No clocks, network services, external fonts or new device capabilities are added
 | --- | --- | --- |
 | [Daily Brief](designs/daily-brief/design.json) | Today’s date, battery charge and free storage in a compact daily summary. | <img src="designs/daily-brief/preview.png" width="240" alt="Daily Brief illustrative preview"> |
 | [Device Ledger](designs/device-ledger/design.json) | Battery, free storage and today’s screen usage in three rows. Usage Access is optional. | <img src="designs/device-ledger/preview.png" width="240" alt="Device Ledger illustrative preview"> |
-| [Memory Journal](designs/memory-journal/design.json) | Your local photo beside today’s date and an editable shared note. | <img src="designs/memory-journal/preview.png" width="240" alt="Memory Journal illustrative preview"> |

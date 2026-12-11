@@ -10,14 +10,6 @@ Read and edit your saved note in an expanding card.
 |---|---|---|
 | [![01A Notepad](designs/notepad-a/preview.png)](designs/notepad-a/preview.png) | [![01B Notepad](designs/notepad-b/preview.png)](designs/notepad-b/preview.png) | [![01C Notepad](designs/notepad-c/preview.png)](designs/notepad-c/preview.png) |
 
-### 02 · Memories
-
-See a favorite photo. Double-tap for the next memory; hold to choose photos.
-
-| 02A · Purpose-built | 02B · Monochrome | 02C · Colorful |
-|---|---|---|
-| [![02A Memories](designs/memories-a/preview.png)](designs/memories-a/preview.png) | [![02B Memories](designs/memories-b/preview.png)](designs/memories-b/preview.png) | [![02C Memories](designs/memories-c/preview.png)](designs/memories-c/preview.png) |
-
 ### 03 · Mini Calendar
 
 Find days with events by their calendar colors. Tap a date for its agenda.
@@ -128,4 +120,3 @@ Remember when you last completed a recurring task. Mark it done or undo the last
 - Calendar month and schedule views informed Mini Calendar. Upcoming appointments informed Up Next. [Google Calendar](https://support.google.com/calendar/answer/10249848) · [Niagara Launcher](https://help.niagaralauncher.app/article/76-calendar-faq)
 - Direct completion informed Checklist. [Apple Reminders](https://support.apple.com/en-me/guide/iphone/iph3fb74d597/ios)
 - Contact shortcuts and the daily top-three breakdown informed Favorite People and Screen Time Today. [Google Contacts](https://support.google.com/contacts/answer/14441684) · [Android Digital Wellbeing](https://support.google.com/android/answer/9346420)
-- The Memories previews use the Apollo 8 Earthrise photograph, credited to NASA. Installed widgets use the owner's selected photos. [NASA image AS08-14-2383](https://images.nasa.gov/details/as08-14-2383)

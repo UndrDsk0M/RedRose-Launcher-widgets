@@ -47,51 +47,6 @@
       }
     },
     {
-      "id": "memories-a",
-      "name": "02A · Memories",
-      "description": "See a favorite photo. Double-tap for the next memory; hold to choose photos.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/memories-a/design.json",
-        "sha256": "63b946530b852d35c7ec87c034d1593759a1dc1c54f7806f53d8dc07b5c6f747"
-      },
-      "preview": {
-        "path": "designs/memories-a/preview.png",
-        "sha256": "5c007438e4b7b05ddff799104927dea653998a71b2e1c25753f65dc0a4f146dd"
-      }
-    },
-    {
-      "id": "memories-b",
-      "name": "02B · Memories",
-      "description": "See a favorite photo. Double-tap for the next memory; hold to choose photos.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/memories-b/design.json",
-        "sha256": "e422e7d67bbde736fd449c1bf1d5739bb55138ca63d449f6f6c73193cc043f89"
-      },
-      "preview": {
-        "path": "designs/memories-b/preview.png",
-        "sha256": "0f9b7b70b9a1e29002668125aedf6fa41c299f266b6710ccc0df21e73e0b4110"
-      }
-    },
-    {
-      "id": "memories-c",
-      "name": "02C · Memories",
-      "description": "See a favorite photo. Double-tap for the next memory; hold to choose photos.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/memories-c/design.json",
-        "sha256": "c2fc8abc96752ef58926ba7582b5122b0b5d0c604a9f68541e6e3c0964eeb184"
-      },
-      "preview": {
-        "path": "designs/memories-c/preview.png",
-        "sha256": "8725c71460ec96fb71f7f8ce13e7baf2044a62fbbde3cb05b7e445471c725aef"
-      }
-    },
-    {
       "id": "mini-calendar-a",
       "name": "03A · Mini Calendar",
       "description": "Find days with events by their calendar colors. Tap a date for its agenda.",
