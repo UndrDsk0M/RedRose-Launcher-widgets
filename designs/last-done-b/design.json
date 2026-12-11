@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "last-done-b",
+  "sources": [],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "last-done",
+    "variant": "b"
+  },
+  "assets": {}
+}

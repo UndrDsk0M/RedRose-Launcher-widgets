@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "up-next-c",
+  "sources": [
+    "calendar"
+  ],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "up-next",
+    "variant": "c"
+  },
+  "assets": {}
+}

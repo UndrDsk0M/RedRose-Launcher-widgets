@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "their-time-c",
+  "sources": [],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "their-time",
+    "variant": "c"
+  },
+  "assets": {}
+}

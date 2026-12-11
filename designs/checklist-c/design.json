@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "checklist-c",
+  "sources": [],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "checklist",
+    "variant": "c"
+  },
+  "assets": {}
+}

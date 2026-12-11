@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "mini-calendar-c",
+  "sources": [
+    "calendar"
+  ],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "mini-calendar",
+    "variant": "c"
+  },
+  "assets": {}
+}

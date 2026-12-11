@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "continue-reading-c",
+  "sources": [],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "continue-reading",
+    "variant": "c"
+  },
+  "assets": {}
+}

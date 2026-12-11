@@ -1,37 +1,6 @@
-# RedRose · Widget and clock designs
+# First-page widget review branch
 
-Data-only designs for RedRose Launcher. The app downloads JSON and raster assets,
-validates them, and caches installed designs for offline use. It never downloads
-or executes widget code from this repository.
-
-## Use in the app
-
-Open **Add widget → Widget catalog**, install a design, then choose **Add to dashboard**.
-Pull down to refresh the catalog. Installed designs work offline; **Update** applies
-a newer design when you choose it. **Remove** deletes its downloaded design and
-removes it from the dashboard, while your saved photos and note remain local.
-
-Requires an app build with catalog renderer **1**. Older builds without the catalog
-need a normal Play Store app update first.
-
-## Starter designs
-
-**[Browse the expanded widget collection →](COLLECTION.md)** 54 more designs for
-RedRose 1.0.4 (8): battery, activity, storage, notes, calendar, photos and combined
-cards. The catalog now contains the maximum 60 entries supported by renderer 1.
-Each addition includes an illustrative preview. Install up to 24 designs at once.
-
-Contributors can run `python3 tools/validate.py` before publishing; see
-[collection tooling](tools/README.md) for generation and preview details.
-
-| Design | Preview |
-| --- | --- |
-| [Clear Battery](designs/clear-battery/design.json) | <img src="designs/clear-battery/preview.png" width="225" alt="Clear Battery preview"> |
-| [Week Bars](designs/week-bars/design.json) | <img src="designs/week-bars/preview.png" width="225" alt="Week Bars preview"> |
-| [Quiet Storage](designs/quiet-storage/design.json) | <img src="designs/quiet-storage/preview.png" width="225" alt="Quiet Storage preview"> |
-| [Memory Frame](designs/memory-frame/design.json) | <img src="designs/memory-frame/preview.png" width="225" alt="Memory Frame preview"> |
-| [Daily Note](designs/daily-note/design.json) | <img src="designs/daily-note/preview.png" width="225" alt="Daily Note preview"> |
-| [Date Card](designs/date-card/design.json) | <img src="designs/date-card/preview.png" width="225" alt="Date Card preview"> |
+[Compare the 45 working widget designs](REVIEW.md). These candidates require Play edition renderer 2. The live catalog and clock collection are available on [main](https://github.com/UndrDsk0M/RedRose-Launcher-widgets/tree/main).
 
 ## Clock styles · RedRose 1.0.4 and newer
 

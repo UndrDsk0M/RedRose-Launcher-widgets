@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "favorite-people-a",
+  "sources": [],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "favorite-people",
+    "variant": "a"
+  },
+  "assets": {}
+}

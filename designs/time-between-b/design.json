@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "time-between-b",
+  "sources": [
+    "calendar"
+  ],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "time-between",
+    "variant": "b"
+  },
+  "assets": {}
+}

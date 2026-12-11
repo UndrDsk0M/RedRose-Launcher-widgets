@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "next-alarm-b",
+  "sources": [],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "next-alarm",
+    "variant": "b"
+  },
+  "assets": {}
+}

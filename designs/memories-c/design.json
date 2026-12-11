@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "memories-c",
+  "sources": [
+    "photos"
+  ],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "memories",
+    "variant": "c"
+  },
+  "assets": {}
+}

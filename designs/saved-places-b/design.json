@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "saved-places-b",
+  "sources": [],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "saved-places",
+    "variant": "b"
+  },
+  "assets": {}
+}
