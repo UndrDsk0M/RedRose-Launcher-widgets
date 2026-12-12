@@ -2,21 +2,6 @@
   "schemaVersion": 1,
   "designs": [
     {
-      "id": "notepad-a",
-      "name": "01A · Notepad",
-      "description": "Read and edit your saved note in an expanding card.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/notepad-a/design.json",
-        "sha256": "f1329b951facbca675bbf76ba66debab68e0b65a72e2293bcc920653ea67e801"
-      },
-      "preview": {
-        "path": "designs/notepad-a/preview.png",
-        "sha256": "4966ce285fd0c286d4c77c46201221c2c167e2d7336c5f1461b3fb9860374b77"
-      }
-    },
-    {
       "id": "notepad-b",
       "name": "01B · Notepad",
       "description": "Read and edit your saved note in an expanding card.",
@@ -29,36 +14,6 @@
       "preview": {
         "path": "designs/notepad-b/preview.png",
         "sha256": "4995176cfccb986c3eff1824452673954a5cafeb42a903454f8e02aad5f92272"
-      }
-    },
-    {
-      "id": "notepad-c",
-      "name": "01C · Notepad",
-      "description": "Read and edit your saved note in an expanding card.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/notepad-c/design.json",
-        "sha256": "54ff5a419347a7af1ff5f4bcc0ddc2b6a0221e1112783408820263ff18904b00"
-      },
-      "preview": {
-        "path": "designs/notepad-c/preview.png",
-        "sha256": "9eb4fc44575fa5bcee95793b976cdf4250811e67f05adb1d79d07aa1a81f3b27"
-      }
-    },
-    {
-      "id": "mini-calendar-a",
-      "name": "03A · Mini Calendar",
-      "description": "Find days with events by their calendar colors. Tap a date for its agenda.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/mini-calendar-a/design.json",
-        "sha256": "d52bd0865c4a073c8bd64ad18984a030b3358baeeecf11ad0e6d4ef78967df86"
-      },
-      "preview": {
-        "path": "designs/mini-calendar-a/preview.png",
-        "sha256": "fa09da55f2151abed21d4b740f823b6a83512f4a8d4500f9eb62ac3a58341d8d"
       }
     },
     {
@@ -77,36 +32,6 @@
       }
     },
     {
-      "id": "mini-calendar-c",
-      "name": "03C · Mini Calendar",
-      "description": "Find days with events by their calendar colors. Tap a date for its agenda.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/mini-calendar-c/design.json",
-        "sha256": "a6147a8f628cb7a31757f124b5e610eb28c04aa869a4537ca87afcd5bc2ea3fb"
-      },
-      "preview": {
-        "path": "designs/mini-calendar-c/preview.png",
-        "sha256": "552e83a888e17378635b7f0ff6f22a3967a2f87e789474c8d7c985eb8fc4f75c"
-      }
-    },
-    {
-      "id": "up-next-a",
-      "name": "04A · Up Next",
-      "description": "See the time, title and place of your next timed appointment.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/up-next-a/design.json",
-        "sha256": "53f0fbde5f39b682377713f17d2e65849c47cfbe7f8861d9d50f00de8070ce6b"
-      },
-      "preview": {
-        "path": "designs/up-next-a/preview.png",
-        "sha256": "e418ae1dcd8ceeca7a92839672f6d7268ee644204c8099c77ad3eb937c185c46"
-      }
-    },
-    {
       "id": "up-next-b",
       "name": "04B · Up Next",
       "description": "See the time, title and place of your next timed appointment.",
@@ -119,36 +44,6 @@
       "preview": {
         "path": "designs/up-next-b/preview.png",
         "sha256": "cf4e2df7c97ea32349721eaf2ac82de423254d4934ecb7bdea5b89eebc0c68f7"
-      }
-    },
-    {
-      "id": "up-next-c",
-      "name": "04C · Up Next",
-      "description": "See the time, title and place of your next timed appointment.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/up-next-c/design.json",
-        "sha256": "3f2db87f5dd736753bc36062af76cb247f3c81a2fe69d5311dd8f3daa7c7b7f4"
-      },
-      "preview": {
-        "path": "designs/up-next-c/preview.png",
-        "sha256": "12a23b66ec3625c1d55d178b2c2612ba0cd69b7478dc7195d8fab1e8d09977ed"
-      }
-    },
-    {
-      "id": "checklist-a",
-      "name": "05A · Checklist",
-      "description": "Keep a list on the dashboard. Check off items or add one as you go.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/checklist-a/design.json",
-        "sha256": "14ffed90d2f989486c25b4267891c3a3325bf8847c3cf93b32b3dffd8c49d147"
-      },
-      "preview": {
-        "path": "designs/checklist-a/preview.png",
-        "sha256": "a1d80da9aa3753dfe933254324ac2d9235f255b3a95df1f76fa0c606209fa480"
       }
     },
     {
@@ -167,36 +62,6 @@
       }
     },
     {
-      "id": "checklist-c",
-      "name": "05C · Checklist",
-      "description": "Keep a list on the dashboard. Check off items or add one as you go.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/checklist-c/design.json",
-        "sha256": "c6f3a01a88041f266efaf91610bd21642e88664b4f559ed10e3245456078dbc2"
-      },
-      "preview": {
-        "path": "designs/checklist-c/preview.png",
-        "sha256": "799a82ea349fcd4b996151c934af8daa1110f80ecce93c625f064a939217a1cc"
-      }
-    },
-    {
-      "id": "time-between-a",
-      "name": "06A · Time Between",
-      "description": "Find the next free interval within your chosen day hours.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/time-between-a/design.json",
-        "sha256": "73f32d6e01bcc6ab8a0f9b4af832bf83a471a40a7b03f24225c40267b967e77e"
-      },
-      "preview": {
-        "path": "designs/time-between-a/preview.png",
-        "sha256": "3b4f26e85a866892d4a38c0da24364177a3a454c0e7e8cd83406c7cd5f23c405"
-      }
-    },
-    {
       "id": "time-between-b",
       "name": "06B · Time Between",
       "description": "Find the next free interval within your chosen day hours.",
@@ -209,36 +74,6 @@
       "preview": {
         "path": "designs/time-between-b/preview.png",
         "sha256": "de03f87436e90428e7d88e32e059a15bcdd2cbfaeef13e36e12d3ee8bd0dc024"
-      }
-    },
-    {
-      "id": "time-between-c",
-      "name": "06C · Time Between",
-      "description": "Find the next free interval within your chosen day hours.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/time-between-c/design.json",
-        "sha256": "09ce4d313b2a88b3eb6a27fafe1da863255d3515c8f7312c5cfe02783b0eab52"
-      },
-      "preview": {
-        "path": "designs/time-between-c/preview.png",
-        "sha256": "478431c3a6c3d228f9afde59842df31c3a372d792482a857ca8ec173b1679b5f"
-      }
-    },
-    {
-      "id": "counting-down-a",
-      "name": "07A · Counting Down",
-      "description": "Pin an occasion and see how many days are left.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/counting-down-a/design.json",
-        "sha256": "19bccf2feec748a6716f1885960d00a01bef2797581190437015b18c280a3550"
-      },
-      "preview": {
-        "path": "designs/counting-down-a/preview.png",
-        "sha256": "3c113aa34a5c8977727d237601bf762fa785959141c6084737b8f07037122363"
       }
     },
     {
@@ -257,36 +92,6 @@
       }
     },
     {
-      "id": "counting-down-c",
-      "name": "07C · Counting Down",
-      "description": "Pin an occasion and see how many days are left.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/counting-down-c/design.json",
-        "sha256": "8b3f439e37a989cee3e332b0a7ccba09c765c470ee1ffaee31c329e0a995b742"
-      },
-      "preview": {
-        "path": "designs/counting-down-c/preview.png",
-        "sha256": "35d140198d745470dcf559cbb42a8259338926f7faa7a726c37003a661801c6f"
-      }
-    },
-    {
-      "id": "quick-timer-a",
-      "name": "08A · Quick Timer",
-      "description": "Start a timer from one of three editable presets.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/quick-timer-a/design.json",
-        "sha256": "ea187a63a8e5095750374f39f286df18e390c0d05b8230ee8af4fadab5d4dabb"
-      },
-      "preview": {
-        "path": "designs/quick-timer-a/preview.png",
-        "sha256": "081e0681437d09440ce65b6068388c309bfc26b5eda452289d5a1f29f7e1af59"
-      }
-    },
-    {
       "id": "quick-timer-b",
       "name": "08B · Quick Timer",
       "description": "Start a timer from one of three editable presets.",
@@ -299,36 +104,6 @@
       "preview": {
         "path": "designs/quick-timer-b/preview.png",
         "sha256": "03b146b4ee8d476c58d1458cb2a61b1ab4d5679e2692b30f1261206d14107447"
-      }
-    },
-    {
-      "id": "quick-timer-c",
-      "name": "08C · Quick Timer",
-      "description": "Start a timer from one of three editable presets.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/quick-timer-c/design.json",
-        "sha256": "591bbaa9efbf93d8a9493db81f373e4aef3f06ad6490e630bba1492085d8725b"
-      },
-      "preview": {
-        "path": "designs/quick-timer-c/preview.png",
-        "sha256": "40d8e1a8f6f2a177e34126f7748dec1db2435e19027b68a73ceb85e77fb2737a"
-      }
-    },
-    {
-      "id": "next-alarm-a",
-      "name": "09A · Next Alarm",
-      "description": "Check the day and time of the next Android alarm.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/next-alarm-a/design.json",
-        "sha256": "8564522070afbb638da2d672813ac0e507fe5b292304fae7cee98d360e166439"
-      },
-      "preview": {
-        "path": "designs/next-alarm-a/preview.png",
-        "sha256": "ebc06b4e68aeb5ba2dee70c408918e1ad919ff3fd07f4a5c8ce0e9646238f02f"
       }
     },
     {
@@ -347,36 +122,6 @@
       }
     },
     {
-      "id": "next-alarm-c",
-      "name": "09C · Next Alarm",
-      "description": "Check the day and time of the next Android alarm.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/next-alarm-c/design.json",
-        "sha256": "dcec972e34e06c74ad8a0cad1c60996e42c0a96ec90a90ff273ab6c2f573d05d"
-      },
-      "preview": {
-        "path": "designs/next-alarm-c/preview.png",
-        "sha256": "fc44548356fd2994e36ecc03f6131e8549c769137611313c2ff1339baf428a9d"
-      }
-    },
-    {
-      "id": "favorite-people-a",
-      "name": "10A · Favorite People",
-      "description": "Choose up to three people to dial or message.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/favorite-people-a/design.json",
-        "sha256": "a410228ef3dc741fec59f13f472b19072caf0a6195d3f95503ef02b7cc91b773"
-      },
-      "preview": {
-        "path": "designs/favorite-people-a/preview.png",
-        "sha256": "e269178088df676eb785eaad638269299985d53814ff91ecc2de530c9bbfdbbb"
-      }
-    },
-    {
       "id": "favorite-people-b",
       "name": "10B · Favorite People",
       "description": "Choose up to three people to dial or message.",
@@ -389,36 +134,6 @@
       "preview": {
         "path": "designs/favorite-people-b/preview.png",
         "sha256": "fe548c1cae13e14c59cad8cad9878f17f904e77520dbc7d218759af51bcd919c"
-      }
-    },
-    {
-      "id": "favorite-people-c",
-      "name": "10C · Favorite People",
-      "description": "Choose up to three people to dial or message.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/favorite-people-c/design.json",
-        "sha256": "88ca6284ceb2826d44a76a034f5c15f15f557b1a52821cc13365cf3cc21bbc93"
-      },
-      "preview": {
-        "path": "designs/favorite-people-c/preview.png",
-        "sha256": "cd59b9a065ba6394a73bb045ea1578ae7548c72a5b1b45daf61b4f1d6b794597"
-      }
-    },
-    {
-      "id": "saved-places-a",
-      "name": "11A · Saved Places",
-      "description": "Get directions to one of three saved destinations.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/saved-places-a/design.json",
-        "sha256": "abf2bb430a758a66881814461bcb77bad965b609c7748cc20547976e11e46318"
-      },
-      "preview": {
-        "path": "designs/saved-places-a/preview.png",
-        "sha256": "4b6341c88a2e935d4c35d1630c7b97e1a6560b95aa691484abb9e6eaffaf776e"
       }
     },
     {
@@ -437,36 +152,6 @@
       }
     },
     {
-      "id": "saved-places-c",
-      "name": "11C · Saved Places",
-      "description": "Get directions to one of three saved destinations.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/saved-places-c/design.json",
-        "sha256": "a1a1c85e3a05a3768aa4be25a4ee6a779a89c767fba1001fac76904b270db900"
-      },
-      "preview": {
-        "path": "designs/saved-places-c/preview.png",
-        "sha256": "efdbcfdf67e0c9b74ff35faaf080edb9cb94898a3184963c0e632e1cbba4bdc3"
-      }
-    },
-    {
-      "id": "continue-reading-a",
-      "name": "12A · Continue Reading",
-      "description": "Return to the passage where you left off in your book.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/continue-reading-a/design.json",
-        "sha256": "182cdc05eed67d7ab57286ef7d08d81c68b83fdee5e6c67837716419157637df"
-      },
-      "preview": {
-        "path": "designs/continue-reading-a/preview.png",
-        "sha256": "27d878edfbb7cac4660e4baf95d67d2519c48f3b5fdd7db935eb335f910b27a1"
-      }
-    },
-    {
       "id": "continue-reading-b",
       "name": "12B · Continue Reading",
       "description": "Return to the passage where you left off in your book.",
@@ -479,36 +164,6 @@
       "preview": {
         "path": "designs/continue-reading-b/preview.png",
         "sha256": "f24bd458d3d0b83fffdec4beddd9504cee66b09dfadd154b09426e9da0838453"
-      }
-    },
-    {
-      "id": "continue-reading-c",
-      "name": "12C · Continue Reading",
-      "description": "Return to the passage where you left off in your book.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/continue-reading-c/design.json",
-        "sha256": "a3d071e288868a6bc4e7dab26fb88670d24c4dda87be96146ed81ff8f41591be"
-      },
-      "preview": {
-        "path": "designs/continue-reading-c/preview.png",
-        "sha256": "aa6e7e533be0db0dd184a0c523fb00c5cf444db870838330b40d9fa90022019c"
-      }
-    },
-    {
-      "id": "screen-time-today-a",
-      "name": "13A · Screen Time Today",
-      "description": "Check estimated foreground time and your three most-used apps.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/screen-time-today-a/design.json",
-        "sha256": "2f560500625082b5c02cac1f26332f4b894512d8eccdbd2b85ddf9f4b22d6200"
-      },
-      "preview": {
-        "path": "designs/screen-time-today-a/preview.png",
-        "sha256": "bccdabb7afcc5b04f22de194bec3e28812496cd1d0cf9e8836cae224feec6a3f"
       }
     },
     {
@@ -527,36 +182,6 @@
       }
     },
     {
-      "id": "screen-time-today-c",
-      "name": "13C · Screen Time Today",
-      "description": "Check estimated foreground time and your three most-used apps.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/screen-time-today-c/design.json",
-        "sha256": "3554ea86168e5a40f91e1107a56397bda93510daa5ce8548c0d0a14816925216"
-      },
-      "preview": {
-        "path": "designs/screen-time-today-c/preview.png",
-        "sha256": "42a023a4bc0e70eba8e4f963447b41eab5767e7a20da0cd20f913ba6c14413bf"
-      }
-    },
-    {
-      "id": "their-time-a",
-      "name": "14A · Their Time",
-      "description": "Compare the local time and day in two chosen cities.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/their-time-a/design.json",
-        "sha256": "f7bcd5428a2b0aa1e861b7234de02365392e42deb7131743c5ac66ba9ced219c"
-      },
-      "preview": {
-        "path": "designs/their-time-a/preview.png",
-        "sha256": "878944d228da225f764222458e0586756582bd31f343e78d1697c04bda0c8b18"
-      }
-    },
-    {
       "id": "their-time-b",
       "name": "14B · Their Time",
       "description": "Compare the local time and day in two chosen cities.",
@@ -572,36 +197,6 @@
       }
     },
     {
-      "id": "their-time-c",
-      "name": "14C · Their Time",
-      "description": "Compare the local time and day in two chosen cities.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/their-time-c/design.json",
-        "sha256": "38d9bc447b72dd1f70f53d531b510aaa1e3f2c96244ebbb13104a6ebf33f4647"
-      },
-      "preview": {
-        "path": "designs/their-time-c/preview.png",
-        "sha256": "930382a4923888bf4a7acffd1890c63a97f87717213979ed9f4cc114d1000179"
-      }
-    },
-    {
-      "id": "last-done-a",
-      "name": "15A · Last Done",
-      "description": "Remember when you last completed a recurring task. Mark it done or undo the last mark.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/last-done-a/design.json",
-        "sha256": "619cdb192376a9b7e07422b772cbae41e74b1e2bf8aa3d72c4730d6a1fb552fb"
-      },
-      "preview": {
-        "path": "designs/last-done-a/preview.png",
-        "sha256": "005cb98c6a1e2be5103fe2b711fa89894698d02abdc02ed89b22017c433afcb4"
-      }
-    },
-    {
       "id": "last-done-b",
       "name": "15B · Last Done",
       "description": "Remember when you last completed a recurring task. Mark it done or undo the last mark.",
@@ -614,21 +209,6 @@
       "preview": {
         "path": "designs/last-done-b/preview.png",
         "sha256": "66d54a928ac7fd0e02e223f043fa1d577c6e71ec2bec83a9cf3aca0ca69b51f4"
-      }
-    },
-    {
-      "id": "last-done-c",
-      "name": "15C · Last Done",
-      "description": "Remember when you last completed a recurring task. Mark it done or undo the last mark.",
-      "version": 1,
-      "minRenderer": 2,
-      "design": {
-        "path": "designs/last-done-c/design.json",
-        "sha256": "a57e8fe040b9b863080c701f7ef8f447796768aa40e42ac01d39282412daa094"
-      },
-      "preview": {
-        "path": "designs/last-done-c/preview.png",
-        "sha256": "baf9eebad20f646c110b3103ba282bb309c00c99ea5633012ea226ad05cefbe8"
       }
     }
   ]

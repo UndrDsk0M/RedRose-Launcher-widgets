@@ -1,6 +1,6 @@
-# First-page widget review branch
+# RedRose widget and clock designs
 
-[Compare the 42 working widget designs](REVIEW.md). These candidates require Play edition renderer 2. The live catalog and clock collection are available on [main](https://github.com/UndrDsk0M/RedRose-Launcher-widgets/tree/main).
+[Browse the 14 B-layout widgets](REVIEW.md). Open **Widget Shop** and refresh to see the collection. These widgets require Play edition renderer 2.
 
 ## Clock styles · RedRose 1.0.4 and newer
 
@@ -66,7 +66,7 @@ The app reads:
 
 ## Limits
 
-- Schema version: `1`; renderer version: `1`.
+- Catalog schema version: `1`. B-layout widgets require renderer `2`.
 - Catalog: 60 entries, 128 KiB. Design JSON: 24 KiB.
 - Layout: 48 nodes, depth 6, 8 children per row/column.
 - Four raster assets per design, 2 MiB per image, 6 MiB per design.
