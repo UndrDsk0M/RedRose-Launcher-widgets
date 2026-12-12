@@ -2,708 +2,213 @@
   "schemaVersion": 1,
   "designs": [
     {
-      "id": "clear-battery",
-      "name": "Clear Battery",
-      "description": "A quiet battery metric and a fine history line.",
+      "id": "notepad-b",
+      "name": "01B · Notepad",
+      "description": "Read and edit your saved note in an expanding card.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/clear-battery/design.json",
-        "sha256": "0410e9568115505456bfed18db60d9561833b0d840b0fa45db7a711dd57a2534"
+        "path": "designs/notepad-b/design.json",
+        "sha256": "35ed47ce3d627d70a73c1dc0e0bfba58fd4d0e2433e774108a55b8c6f32c5624"
       },
       "preview": {
-        "path": "designs/clear-battery/preview.png",
-        "sha256": "ff7a66e6408ce67147e94de9650210e76b3ae1f97f58313f5e1f27589e5e3ea0"
+        "path": "designs/notepad-b/preview.png",
+        "sha256": "4995176cfccb986c3eff1824452673954a5cafeb42a903454f8e02aad5f92272"
       }
     },
     {
-      "id": "week-bars",
-      "name": "Week Bars",
-      "description": "Seven days of actual app activity. Usage Access is optional.",
+      "id": "mini-calendar-b",
+      "name": "03B · Mini Calendar",
+      "description": "Find days with events by their calendar colors. Tap a date for its agenda.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/week-bars/design.json",
-        "sha256": "317588f08ab3362ec5fdf6e56d48332ba672fef464797ce2a8e9e8d3d661aef1"
+        "path": "designs/mini-calendar-b/design.json",
+        "sha256": "37a921bbc3974c2f59e5a6dea3b09d994eb6e5536039ee21d12f458d06e5cf0a"
       },
       "preview": {
-        "path": "designs/week-bars/preview.png",
-        "sha256": "9e864d34f0fc7697e2c0c6bf419a849a417069e186ac205348c3bf7828ab1dc9"
+        "path": "designs/mini-calendar-b/preview.png",
+        "sha256": "1621d67852250fed478918885001e0073017a3dfe35bc8e81bcf181a13db7574"
       }
     },
     {
-      "id": "quiet-storage",
-      "name": "Quiet Storage",
-      "description": "A slim storage ring with room to breathe.",
+      "id": "up-next-b",
+      "name": "04B · Up Next",
+      "description": "See the time, title and place of your next timed appointment.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/quiet-storage/design.json",
-        "sha256": "45ba3cfa78cea25b347fb445d62d363642aeac27c9c6a8411fbac5600caad1f4"
+        "path": "designs/up-next-b/design.json",
+        "sha256": "5d81a0fc283cb782c7a48ab95d32e7ce2aa66e00820e9b3fa7cb49c90b30a0e5"
       },
       "preview": {
-        "path": "designs/quiet-storage/preview.png",
-        "sha256": "9b0bac96e16665ae78f77453a92da5c7a4b5f68e6426ea498ba5fb48d3b301a1"
+        "path": "designs/up-next-b/preview.png",
+        "sha256": "cf4e2df7c97ea32349721eaf2ac82de423254d4934ecb7bdea5b89eebc0c68f7"
       }
     },
     {
-      "id": "daily-note",
-      "name": "Daily Note",
-      "description": "A serif note card. Tap the text to edit your saved note.",
+      "id": "checklist-b",
+      "name": "05B · Checklist",
+      "description": "Keep a list on the dashboard. Check off items or add one as you go.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/daily-note/design.json",
-        "sha256": "109076df0a7cea2716f8dfca975d2dc411d0b83a0dfad962d99e567426184460"
+        "path": "designs/checklist-b/design.json",
+        "sha256": "ed94d8608aa65959248ea865924db45fb098c50c21e4799938e67b7faa02ac62"
       },
       "preview": {
-        "path": "designs/daily-note/preview.png",
-        "sha256": "62922d60b96e0bc7d36c7b353cba1b69d29306198bea8b44e5ab8c45934a6bd2"
+        "path": "designs/checklist-b/preview.png",
+        "sha256": "45af106d0c2af02de36d7011d4fc0b59048e90fcce9a678212f2f6b1a65f759f"
       }
     },
     {
-      "id": "date-card",
-      "name": "Date Card",
-      "description": "Today, set in large serif typography. Tap to open the calendar.",
+      "id": "time-between-b",
+      "name": "06B · Time Between",
+      "description": "Find the next free interval within your chosen day hours.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/date-card/design.json",
-        "sha256": "40c962a051dd0455489d696efbd1ba146256eedbf4528d5c26d27f6b25f53451"
+        "path": "designs/time-between-b/design.json",
+        "sha256": "74164efc6dee68b03bf48c3254808e5b33f2f39ab3600567101fa39c1e3cb3a0"
       },
       "preview": {
-        "path": "designs/date-card/preview.png",
-        "sha256": "01ad5a7eaa8dd6612e719111e62694ce1b363c6d6af475798e2283f9be355a13"
+        "path": "designs/time-between-b/preview.png",
+        "sha256": "de03f87436e90428e7d88e32e059a15bcdd2cbfaeef13e36e12d3ee8bd0dc024"
       }
     },
     {
-      "id": "charge-ledger",
-      "name": "Charge Ledger",
-      "description": "Battery percentage and charging state in a spacious two-column ledger.",
+      "id": "counting-down-b",
+      "name": "07B · Counting Down",
+      "description": "Pin an occasion and see how many days are left.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/charge-ledger/design.json",
-        "sha256": "b88dcea5062bea4ea7b02e998eb07d004afd45df31f860625592eca065627517"
+        "path": "designs/counting-down-b/design.json",
+        "sha256": "825323225d9214abd7a6974196fc9ee42ae174c0af84e5e89fdd9aae86f12011"
       },
       "preview": {
-        "path": "designs/charge-ledger/preview.png",
-        "sha256": "af89928fdc62c53b3cbea72b76475bc398c211de6ef238944f0d9447707b7a36"
+        "path": "designs/counting-down-b/preview.png",
+        "sha256": "ea41be871abb613971500817f25ab328abb58fc4d8b3aa2b356486813f690477"
       }
     },
     {
-      "id": "power-trace",
-      "name": "Power Trace",
-      "description": "A wide battery history line with percentage and charging state.",
+      "id": "quick-timer-b",
+      "name": "08B · Quick Timer",
+      "description": "Start a timer from one of three editable presets.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/power-trace/design.json",
-        "sha256": "bba519c9940b8c435c2cb4e51978cf0dfeb7d914789a20768b62180cd8ad42d2"
+        "path": "designs/quick-timer-b/design.json",
+        "sha256": "f97244f83a33c243cffe03e4996b4464da6a3fc4a2ace0cffcff288a5ddf5511"
       },
       "preview": {
-        "path": "designs/power-trace/preview.png",
-        "sha256": "d8bd2d269f90443b8288af75008f22a53fed9e0f3f47e8e6bf8850f2c6a52749"
+        "path": "designs/quick-timer-b/preview.png",
+        "sha256": "03b146b4ee8d476c58d1458cb2a61b1ab4d5679e2692b30f1261206d14107447"
       }
     },
     {
-      "id": "battery-beacon",
-      "name": "Battery Beacon",
-      "description": "A centered battery reading with a clear refresh action.",
+      "id": "next-alarm-b",
+      "name": "09B · Next Alarm",
+      "description": "Check the day and time of the next Android alarm.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/battery-beacon/design.json",
-        "sha256": "d0ed22f31a7bda1d24e13b9ccb1d3ce30dabb69a0d1d101382b38f79c0188241"
+        "path": "designs/next-alarm-b/design.json",
+        "sha256": "c7598e6b8fd65a7e65eaea6255cedebfae6432d9ee606678825b98ac157000f4"
       },
       "preview": {
-        "path": "designs/battery-beacon/preview.png",
-        "sha256": "4f950b09229605cf2725a2223d9f7db757a059f91d0d2d0f9138b61807dad0c0"
+        "path": "designs/next-alarm-b/preview.png",
+        "sha256": "20a3296cbfb20c0c924a86097829583ba763bf8b62f1fcbd93fc213fa474ef6e"
       }
     },
     {
-      "id": "charge-sidebar",
-      "name": "Charge Sidebar",
-      "description": "Battery history beside a narrow column of current power readings.",
+      "id": "favorite-people-b",
+      "name": "10B · Favorite People",
+      "description": "Choose up to three people to dial or message.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/charge-sidebar/design.json",
-        "sha256": "f0b02cd8023cbf383578812dc3520dde35247be6480e10a893ae4726124f5972"
+        "path": "designs/favorite-people-b/design.json",
+        "sha256": "bd71300c9bf92e144b98f4747bba49771133da906e0cb26115171387583d3b9f"
       },
       "preview": {
-        "path": "designs/charge-sidebar/preview.png",
-        "sha256": "259c82fcf11462230c46f7e9229c18e0b49bc1c8ed267de05b3bd5245fcf0171"
+        "path": "designs/favorite-people-b/preview.png",
+        "sha256": "fe548c1cae13e14c59cad8cad9878f17f904e77520dbc7d218759af51bcd919c"
       }
     },
     {
-      "id": "power-receipt",
-      "name": "Power Receipt",
-      "description": "A monospace power receipt with labeled status rows.",
+      "id": "saved-places-b",
+      "name": "11B · Saved Places",
+      "description": "Get directions to one of three saved destinations.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/power-receipt/design.json",
-        "sha256": "03f0a94b1fc6449021dcf472ff27aee5c401f929d1d4fb11ff7d894c509eeab5"
+        "path": "designs/saved-places-b/design.json",
+        "sha256": "8b107cd7249c1678fdd9b25b139c4a7c37e6df7f3cb9401dfd4ed7d13dc9a343"
       },
       "preview": {
-        "path": "designs/power-receipt/preview.png",
-        "sha256": "22f53a8626ec0d5231b8674f6db8e822a5713d3701fd4ab31216ff23d570f1a4"
+        "path": "designs/saved-places-b/preview.png",
+        "sha256": "e425cc37abe820dfec7cdbb88a419b7167c01c1b49f9890c5099a52ddf012ce4"
       }
     },
     {
-      "id": "charge-horizon",
-      "name": "Charge Horizon",
-      "description": "A large charge metric over a slim history trace.",
+      "id": "continue-reading-b",
+      "name": "12B · Continue Reading",
+      "description": "Return to the passage where you left off in your book.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/charge-horizon/design.json",
-        "sha256": "2dd6e1e610960ab738fa70caaa2d7ab1935c54bfb902650c333ff38a58672875"
+        "path": "designs/continue-reading-b/design.json",
+        "sha256": "cfc9ad811d897b84d182368b53753e9545bfdd8bb069c1deecf703c8c358fe4e"
       },
       "preview": {
-        "path": "designs/charge-horizon/preview.png",
-        "sha256": "dc15b5d625654ab19b497adafcb708716588beaaf5fd19e5cd365589b252ac53"
+        "path": "designs/continue-reading-b/preview.png",
+        "sha256": "f24bd458d3d0b83fffdec4beddd9504cee66b09dfadd154b09426e9da0838453"
       }
     },
     {
-      "id": "usage-ledger",
-      "name": "Usage Ledger",
-      "description": "Today’s screen time paired with the recorded usage bars. Usage Access is optional.",
+      "id": "screen-time-today-b",
+      "name": "13B · Screen Time Today",
+      "description": "Check estimated foreground time and your three most-used apps.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/usage-ledger/design.json",
-        "sha256": "5f2a14f5abf48936e7782e10cc6ce83ff481335a697f603a202bb25f9925c926"
+        "path": "designs/screen-time-today-b/design.json",
+        "sha256": "b0954479a623c06485599a39bd3dae6285878a2a2b755fc2c3c5c36511c77bdf"
       },
       "preview": {
-        "path": "designs/usage-ledger/preview.png",
-        "sha256": "1041e471811ae915406d1d903710d7f8c4cbd315108384b87a942c85912a02db"
+        "path": "designs/screen-time-today-b/preview.png",
+        "sha256": "d023679ebb4bfb94b716351c17e296b3ae0379850f0f9fcc1482ff8657559cf9"
       }
     },
     {
-      "id": "screen-rhythm",
-      "name": "Screen Rhythm",
-      "description": "Usage bars take center stage below today’s screen-time reading. Requires Usage Access.",
+      "id": "their-time-b",
+      "name": "14B · Their Time",
+      "description": "Compare the local time and day in two chosen cities.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/screen-rhythm/design.json",
-        "sha256": "24485b75a5a08d8579b66ef55904810f2f4b6012d599b8762bd671dfb9d7487d"
+        "path": "designs/their-time-b/design.json",
+        "sha256": "9b48a6b94ba3db3bb269d6f1f854e56f2e98e78998607ae302edf7d803863388"
       },
       "preview": {
-        "path": "designs/screen-rhythm/preview.png",
-        "sha256": "7c89e1d932db0bd7c8286079d093221cf076bd010e6ac6d6f691cfb9c957d533"
+        "path": "designs/their-time-b/preview.png",
+        "sha256": "954bab6c322e3f8b5684ae180c560043cd81001cca99f33ebee84183f9793e1f"
       }
     },
     {
-      "id": "usage-spotlight",
-      "name": "Usage Spotlight",
-      "description": "A centered screen-time metric and refresh action. Usage Access is optional.",
+      "id": "last-done-b",
+      "name": "15B · Last Done",
+      "description": "Remember when you last completed a recurring task. Mark it done or undo the last mark.",
       "version": 1,
-      "minRenderer": 1,
+      "minRenderer": 2,
       "design": {
-        "path": "designs/usage-spotlight/design.json",
-        "sha256": "7b2602be43a510ad5499469f4e6ac3ad80bc28528967f3ba40cede34db0091db"
+        "path": "designs/last-done-b/design.json",
+        "sha256": "98ddacda77c5b7aada85f8d6fb21f49731f5f3d5e9bf1506de4f1ea6d1e00a32"
       },
       "preview": {
-        "path": "designs/usage-spotlight/preview.png",
-        "sha256": "9d30d2e57090ed557fecc68f842d310aacb778383864bea46652a5271c0c7739"
-      }
-    },
-    {
-      "id": "activity-footer",
-      "name": "Activity Footer",
-      "description": "A broad usage chart with a compact reading beneath it. Requires Usage Access.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/activity-footer/design.json",
-        "sha256": "29f58188fd7d62216914d455d5b611a8e90efd2698f57fa9f2aad807508b7960"
-      },
-      "preview": {
-        "path": "designs/activity-footer/preview.png",
-        "sha256": "f1b18810ca6debfd58226a37d79f4bd8d61bd2000e6df6d3b5bee5c57909f2c8"
-      }
-    },
-    {
-      "id": "usage-receipt",
-      "name": "Usage Receipt",
-      "description": "A monospace daily usage summary with a compact chart. Usage Access is optional.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/usage-receipt/design.json",
-        "sha256": "97429cafa9e4dca6d5c8efb2f434420ba90ad7c36b974f22e1528e0c8910532e"
-      },
-      "preview": {
-        "path": "designs/usage-receipt/preview.png",
-        "sha256": "857430e258e8e93b41e0b8c013acb2c201e948fb58506332dd37b9f7f381ffe0"
-      }
-    },
-    {
-      "id": "activity-sidebar",
-      "name": "Activity Sidebar",
-      "description": "A tall usage chart beside a serif daily reading. Requires Usage Access.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/activity-sidebar/design.json",
-        "sha256": "160268a24290a73ef95d70b3b25d59071d6e31b7d227cfc5c5b7290849f854cc"
-      },
-      "preview": {
-        "path": "designs/activity-sidebar/preview.png",
-        "sha256": "f47a99ba25be3cdd335dcea85c489ce440c4c872f3fad52e57527e78ae7fb930"
-      }
-    },
-    {
-      "id": "storage-dial",
-      "name": "Storage Dial",
-      "description": "Used-storage ring beside free and total device capacity.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/storage-dial/design.json",
-        "sha256": "e27af0f1592a1cbb22810d566bbd5dbf49a62e5985eaa4728621597c1cb55a85"
-      },
-      "preview": {
-        "path": "designs/storage-dial/preview.png",
-        "sha256": "74726c39c9c9ae66b7025e098f6ee690c1a3a2ecb695478d0945e6da6ad9a96e"
-      }
-    },
-    {
-      "id": "capacity-ledger",
-      "name": "Capacity Ledger",
-      "description": "Free, used and total storage arranged as labeled rows.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/capacity-ledger/design.json",
-        "sha256": "42368eeed21351f3c547e037aa9732e337fef8317654c556ac473a00a2908578"
-      },
-      "preview": {
-        "path": "designs/capacity-ledger/preview.png",
-        "sha256": "5ff63938f714af1d52d31c0c4787960ebddfa1c910da43aee7b3959d784ef802"
-      }
-    },
-    {
-      "id": "space-spotlight",
-      "name": "Space Spotlight",
-      "description": "A large centered free-space reading with total capacity beneath.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/space-spotlight/design.json",
-        "sha256": "f4ee8a3c2083855c1589455cc06ce06e29785918f40a15d416faea602df74878"
-      },
-      "preview": {
-        "path": "designs/space-spotlight/preview.png",
-        "sha256": "2b0b94a67ac966fa77e1b1e02dc8bd2339e8178ec693beb3872f1e3c4b9e2e65"
-      }
-    },
-    {
-      "id": "storage-orbit",
-      "name": "Storage Orbit",
-      "description": "A central storage ring with the free capacity in a footer.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/storage-orbit/design.json",
-        "sha256": "783e2535e5c9205d6394d3002942e08be7f04d240b0f49c8e4e486c4f9b59acd"
-      },
-      "preview": {
-        "path": "designs/storage-orbit/preview.png",
-        "sha256": "eebc5140029eded770ce59fb595a104083aa467da7e1008d893c37f1cca2c49a"
-      }
-    },
-    {
-      "id": "capacity-split",
-      "name": "Capacity Split",
-      "description": "Free and total storage given equal room in a two-column layout.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/capacity-split/design.json",
-        "sha256": "85c989a4f9f1be4f642b7a0e349f3a3aedf17882db6fb6067917b96bd98243c2"
-      },
-      "preview": {
-        "path": "designs/capacity-split/preview.png",
-        "sha256": "32c7414e623b2c291f5d4435ee0d6a75cbeb93b23276329a17c751a9e21b45c6"
-      }
-    },
-    {
-      "id": "storage-sidebar",
-      "name": "Storage Sidebar",
-      "description": "A small storage ring with an oversized free-space figure.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/storage-sidebar/design.json",
-        "sha256": "6f934d03a907899ec2d84f2616acd1f2979d19518ace564e494e71141df78988"
-      },
-      "preview": {
-        "path": "designs/storage-sidebar/preview.png",
-        "sha256": "638f75919c7b035851ac4259d418e46dd9136855c3471a0b339544053606524d"
-      }
-    },
-    {
-      "id": "note-manuscript",
-      "name": "Note Manuscript",
-      "description": "A roomy serif note with an edit footer. Uses your shared local note.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/note-manuscript/design.json",
-        "sha256": "dd2aa92b51b5e1168908e779129ef2fca31ef474c2951924311434c5d4d631f4"
-      },
-      "preview": {
-        "path": "designs/note-manuscript/preview.png",
-        "sha256": "d3a709b7828991093ef763ac8a7954b253d25d5fccfe4c44176e92c056f226f9"
-      }
-    },
-    {
-      "id": "note-terminal",
-      "name": "Note Terminal",
-      "description": "Your local note in a compact monospace memo layout.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/note-terminal/design.json",
-        "sha256": "7778e0453d597e548f901e349d21c6198eb138cdc7bfb85a35b3986b9c481d49"
-      },
-      "preview": {
-        "path": "designs/note-terminal/preview.png",
-        "sha256": "9b8e693ee10eef84190872e97d5b1790321f548acb6f62d17939972bb03a0e8b"
-      }
-    },
-    {
-      "id": "note-centerpiece",
-      "name": "Note Centerpiece",
-      "description": "A centered note card with a large tappable writing area.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/note-centerpiece/design.json",
-        "sha256": "47697f0b2efda870a96150dc77bfc2528ac06577b202fc2fdb0be9defa2543d6"
-      },
-      "preview": {
-        "path": "designs/note-centerpiece/preview.png",
-        "sha256": "b84d902fe193e6d40e900819b3abec204d2ae4923b6c197405cb6c3ce8297db2"
-      }
-    },
-    {
-      "id": "note-margin",
-      "name": "Note Margin",
-      "description": "An asymmetric memo with a slim label column and a wide editable note.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/note-margin/design.json",
-        "sha256": "672e9ee0d836acd4f411990d7985102b746388f0ac9128490cb30e75c0a6a6e5"
-      },
-      "preview": {
-        "path": "designs/note-margin/preview.png",
-        "sha256": "ef6ee26e6e0b96a4052aa3a5081acbdafdbfca2ec087e7ba97f4bd752f54b6b9"
-      }
-    },
-    {
-      "id": "note-open-page",
-      "name": "Note Open Page",
-      "description": "Your note fills a quiet glass page with an unobtrusive edit label.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/note-open-page/design.json",
-        "sha256": "46b14cdd13ef6a4e0a0cd5ff9fb4601ec60ed3e0d9b17c9a2319cedb44817b3c"
-      },
-      "preview": {
-        "path": "designs/note-open-page/preview.png",
-        "sha256": "e7287a59c14ab952ad8b56a01845935b44e89cada15573a9287a2daca2a57604"
-      }
-    },
-    {
-      "id": "note-pocket",
-      "name": "Note Pocket",
-      "description": "An amber memo with a generous writing area and small heading.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/note-pocket/design.json",
-        "sha256": "6ac1f4763fb413b43d0c615adb2fb980be2b7f41aeb17c51d03450c5ea6f8c91"
-      },
-      "preview": {
-        "path": "designs/note-pocket/preview.png",
-        "sha256": "295398e4b03c9209445fa99cfe2974184d91e0eaaaaba77d563be70af1fa1d92"
-      }
-    },
-    {
-      "id": "date-almanac",
-      "name": "Date Almanac",
-      "description": "An oversized day beside today’s date. Tap anywhere to open the calendar.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/date-almanac/design.json",
-        "sha256": "de1b16ad17f7c6e69b878744e85389cbb25b15bdfe187b0ce5ebd9816f6add19"
-      },
-      "preview": {
-        "path": "designs/date-almanac/preview.png",
-        "sha256": "896421323485665dbefc3364e429e7be0e92e30628bfff3f8ff4bbcffc82f979"
-      }
-    },
-    {
-      "id": "date-marquee",
-      "name": "Date Marquee",
-      "description": "Today’s full date centered on a spacious glass card.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/date-marquee/design.json",
-        "sha256": "8c238ab7ffa93a5311cd1ed62ece611ae6d827822386d6cecdae8ae2369b6cb6"
-      },
-      "preview": {
-        "path": "designs/date-marquee/preview.png",
-        "sha256": "a9cc8873d8cf2bc91a64d03f323f1c2d15d34a30f0b8392e390b83608a95ae69"
-      }
-    },
-    {
-      "id": "day-monument",
-      "name": "Day Monument",
-      "description": "A large centered day numeral with today’s date underneath.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/day-monument/design.json",
-        "sha256": "80e4d0ddf7c5d761dedda931ed84e1126aacd8467c4f026f500a7763a8b2d1f7"
-      },
-      "preview": {
-        "path": "designs/day-monument/preview.png",
-        "sha256": "4a08df0c64f3f0a0ea3f2cca5d93798e0bf21adcbb5ee76fccc88cc6aa7f2fda"
-      }
-    },
-    {
-      "id": "date-ticket",
-      "name": "Date Ticket",
-      "description": "A monospace date ticket with a clear calendar action.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/date-ticket/design.json",
-        "sha256": "ae899b0a459a41d514b55cff909c76e0783c7e61f7085d206d15410e5d4a5f56"
-      },
-      "preview": {
-        "path": "designs/date-ticket/preview.png",
-        "sha256": "2871641801c5bdc604835a58525a78201445b501ca4ad4a91658371d6fe2242b"
-      }
-    },
-    {
-      "id": "date-corner",
-      "name": "Date Corner",
-      "description": "A right-aligned date with a large day numeral below.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/date-corner/design.json",
-        "sha256": "b0df66f2eb739b4bf6d2fa1f28cb238d55326cda9066699b4e95832b6a289cb7"
-      },
-      "preview": {
-        "path": "designs/date-corner/preview.png",
-        "sha256": "2858dc6a772319cc19a1268db3a982371f585f2bd7a2b587f1e4a363249beff5"
-      }
-    },
-    {
-      "id": "calendar-invitation",
-      "name": "Calendar Invitation",
-      "description": "An understated date card that opens the built-in calendar panel.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/calendar-invitation/design.json",
-        "sha256": "afc4cc6697efd8b8bc6585ed5dab65b123d2aa8bd59a8c9540b020b62b596edc"
-      },
-      "preview": {
-        "path": "designs/calendar-invitation/preview.png",
-        "sha256": "4972f874d0d70e796e4721cafc22f86c2115bdb0810cc0d4a9c553b1295e1be4"
-      }
-    },
-    {
-      "id": "day-and-note",
-      "name": "Day and Note",
-      "description": "Today’s date and your local note in separate columns.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/day-and-note/design.json",
-        "sha256": "255e46bdd4f17277a65b60fcad75d0c2ae8b58d63de63867e5b024503f48c7aa"
-      },
-      "preview": {
-        "path": "designs/day-and-note/preview.png",
-        "sha256": "678a5ddfa1d49da345cda375a73ef066b7dbae99a98f972b31e6306ade688521"
-      }
-    },
-    {
-      "id": "day-and-charge",
-      "name": "Day and Charge",
-      "description": "Today’s date and battery charge in separate columns.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/day-and-charge/design.json",
-        "sha256": "ea37b1f15b10510708565b437c67b625bef84834afb09e221ca2894ddbd6c552"
-      },
-      "preview": {
-        "path": "designs/day-and-charge/preview.png",
-        "sha256": "5a571ca3d4f418f411338aa960228747beb43aa2b4e598a9c7882a98184eceac"
-      }
-    },
-    {
-      "id": "day-and-space",
-      "name": "Day and Space",
-      "description": "Today’s date and storage capacity in separate columns.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/day-and-space/design.json",
-        "sha256": "c7b61faf128d9db9e69778cf08bf460a4964018b28f12ce1e239c5e468b9b946"
-      },
-      "preview": {
-        "path": "designs/day-and-space/preview.png",
-        "sha256": "a795f6eb320f92d3744ce13adf6dd4aa2a4eaa3da17bcdf464db12825a13e112"
-      }
-    },
-    {
-      "id": "day-and-usage",
-      "name": "Day and Usage",
-      "description": "Today’s date and screen usage in separate columns. Usage Access is optional.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/day-and-usage/design.json",
-        "sha256": "3bcc38555f7c0d41d67c79a7e50f794b17e2a0f98c76f1608c155cd78839ecc6"
-      },
-      "preview": {
-        "path": "designs/day-and-usage/preview.png",
-        "sha256": "c706ef4e55d1227ae0a83364a4ef801edd961f8936a7eb1240462779adce21e6"
-      }
-    },
-    {
-      "id": "note-and-charge",
-      "name": "Note and Charge",
-      "description": "Your local note and battery charge in separate columns.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/note-and-charge/design.json",
-        "sha256": "226b50b4d542a401ded8ad6332a89854bf369a8acf7bce04ef608574af069917"
-      },
-      "preview": {
-        "path": "designs/note-and-charge/preview.png",
-        "sha256": "5fb9276c1d44be2381c2b13caf6d69cdf423f3584a1ca64613e85c4bde08cbf6"
-      }
-    },
-    {
-      "id": "note-and-space",
-      "name": "Note and Space",
-      "description": "Your local note and storage capacity in separate columns.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/note-and-space/design.json",
-        "sha256": "a713ea38b0b21637429e1a88353844e623c379840c10076ce0ff876dd0374585"
-      },
-      "preview": {
-        "path": "designs/note-and-space/preview.png",
-        "sha256": "ee847ce075b8ff0bbce12e79046035618beb7b3b9e3d5259ce2bde2d9cda8dae"
-      }
-    },
-    {
-      "id": "note-and-usage",
-      "name": "Note and Usage",
-      "description": "Your local note and screen usage in separate columns. Usage Access is optional.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/note-and-usage/design.json",
-        "sha256": "524c77dfea902928eaf73c654486d223060930d378518188ec1d04c734c35568"
-      },
-      "preview": {
-        "path": "designs/note-and-usage/preview.png",
-        "sha256": "b8a2c38a4010ce847ae0590b4752423dbe3a63b942215dc3ca3f0c3e3710ce07"
-      }
-    },
-    {
-      "id": "power-and-space",
-      "name": "Power and Space",
-      "description": "Battery charge and storage capacity in separate columns.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/power-and-space/design.json",
-        "sha256": "1e85fc14ea2f9a09b44c4a977b2515b140bcf70ac022279f03a4f87091ddfe7a"
-      },
-      "preview": {
-        "path": "designs/power-and-space/preview.png",
-        "sha256": "6504fbf9d9fa9c3bd36d8826a72e8d0e8da71d85f74798eef5fa52458c127045"
-      }
-    },
-    {
-      "id": "power-and-usage",
-      "name": "Power and Usage",
-      "description": "Battery charge and screen usage in separate columns. Usage Access is optional.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/power-and-usage/design.json",
-        "sha256": "54a2e336daca38d2b23cc0382bfede01bceb9258c84207bdd11ddf95f66c9fea"
-      },
-      "preview": {
-        "path": "designs/power-and-usage/preview.png",
-        "sha256": "728883c9f386eac0d1524e01b8315f045ab232d1227fddd0dec6da8116b609ec"
-      }
-    },
-    {
-      "id": "space-and-usage",
-      "name": "Space and Usage",
-      "description": "Storage capacity and screen usage in separate columns. Usage Access is optional.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/space-and-usage/design.json",
-        "sha256": "4630380280501bd31ba300ca41b3411640f3ed5a4cf721cbd8ea464e4861d7bc"
-      },
-      "preview": {
-        "path": "designs/space-and-usage/preview.png",
-        "sha256": "efbb3100a6cb1f2e6e0565bfe59e513cb40044f0b802eb4df00ccd3b20af47b0"
-      }
-    },
-    {
-      "id": "daily-brief",
-      "name": "Daily Brief",
-      "description": "Today’s date, battery charge and free storage in a compact daily summary.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/daily-brief/design.json",
-        "sha256": "353424bde78e73b1fca95180eac9aab097dea9e7a5c1ca13cf29b7103631ee49"
-      },
-      "preview": {
-        "path": "designs/daily-brief/preview.png",
-        "sha256": "c1202c0fe3bfec366af5ac788ede191854855fa077f70f25f38f52f14165804e"
-      }
-    },
-    {
-      "id": "device-ledger",
-      "name": "Device Ledger",
-      "description": "Battery, free storage and today’s screen usage in three rows. Usage Access is optional.",
-      "version": 1,
-      "minRenderer": 1,
-      "design": {
-        "path": "designs/device-ledger/design.json",
-        "sha256": "f1c9868228665b1ac0f065c118d89618b4ffd29a16b338b57d74080e5e6f9d3b"
-      },
-      "preview": {
-        "path": "designs/device-ledger/preview.png",
-        "sha256": "23584a5af5fce02f7ae3b8ebd0700e0d31fdebfac586327489961f7583686d86"
+        "path": "designs/last-done-b/preview.png",
+        "sha256": "66d54a928ac7fd0e02e223f043fa1d577c6e71ec2bec83a9cf3aca0ca69b51f4"
       }
     }
   ]

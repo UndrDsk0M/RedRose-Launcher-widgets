@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "quick-timer-b",
+  "sources": [],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "quick-timer",
+    "variant": "b"
+  },
+  "assets": {}
+}

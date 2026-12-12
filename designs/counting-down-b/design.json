@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "counting-down-b",
+  "sources": [],
+  "style": {},
+  "layout": {
+    "type": "tool",
+    "tool": "counting-down",
+    "variant": "b"
+  },
+  "assets": {}
+}

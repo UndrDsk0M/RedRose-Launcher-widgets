@@ -153,3 +153,7 @@ Glass documents allow only `schemaVersion`, `type`, `id`, `name`, `renderer`,
 `background`, and `large`. Text typography/layout/color fields are not accepted
 for glass clocks. `background` is not accepted for text clocks. Unknown renderers
 or fields are rejected. The renderer cannot download or execute code.
+
+## First-page tools (renderer 2)
+
+Declare a root layout with exactly three fields: `{"type":"tool","tool":"mini-calendar","variant":"b"}`. The collection index lists the published titles; tool identifiers are lowercase with hyphen-separated words. The three variants are `a`, `b` and `c`. Set the catalog entry's `minRenderer` to 2. Each tool's data and interactions are provided by the installed launcher. Existing renderer-1 layouts keep their original format.

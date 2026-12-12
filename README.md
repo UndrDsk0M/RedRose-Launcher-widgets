@@ -1,36 +1,6 @@
-# RedRose · Widget and clock designs
+# RedRose widget and clock designs
 
-Data-only designs for RedRose Launcher. The app downloads JSON and raster assets,
-validates them, and caches installed designs for offline use. It never downloads
-or executes widget code from this repository.
-
-## Use in the app
-
-Open **Add widget → Widget catalog**, install a design, then choose **Add to dashboard**.
-Pull down to refresh the catalog. Installed designs work offline; **Update** applies
-a newer design when you choose it. **Remove** deletes its downloaded design and
-removes it from the dashboard, while your saved photos and note remain local.
-
-Requires an app build with catalog renderer **1**. Older builds without the catalog
-need a normal Play Store app update first.
-
-## Starter designs
-
-**[Browse the expanded widget collection →](COLLECTION.md)** 42 more designs for
-RedRose 1.0.4 (8): battery, activity, storage, notes, calendar and combined
-cards. The catalog now contains 47 entries for renderer 1.
-Each addition includes an illustrative preview. Install up to 24 designs at once.
-
-Contributors can run `python3 tools/validate.py` before publishing; see
-[collection tooling](tools/README.md) for generation and preview details.
-
-| Design | Preview |
-| --- | --- |
-| [Clear Battery](designs/clear-battery/design.json) | <img src="designs/clear-battery/preview.png" width="225" alt="Clear Battery preview"> |
-| [Week Bars](designs/week-bars/design.json) | <img src="designs/week-bars/preview.png" width="225" alt="Week Bars preview"> |
-| [Quiet Storage](designs/quiet-storage/design.json) | <img src="designs/quiet-storage/preview.png" width="225" alt="Quiet Storage preview"> |
-| [Daily Note](designs/daily-note/design.json) | <img src="designs/daily-note/preview.png" width="225" alt="Daily Note preview"> |
-| [Date Card](designs/date-card/design.json) | <img src="designs/date-card/preview.png" width="225" alt="Date Card preview"> |
+[Browse the 14 B-layout widgets](REVIEW.md). Open **Widget Shop** and refresh to see the collection. These widgets require Play edition renderer 2.
 
 ## Clock styles · RedRose 1.0.4 and newer
 
@@ -96,7 +66,7 @@ The app reads:
 
 ## Limits
 
-- Schema version: `1`; renderer version: `1`.
+- Catalog schema version: `1`. B-layout widgets require renderer `2`.
 - Catalog: 60 entries, 128 KiB. Design JSON: 24 KiB.
 - Layout: 48 nodes, depth 6, 8 children per row/column.
 - Four raster assets per design, 2 MiB per image, 6 MiB per design.

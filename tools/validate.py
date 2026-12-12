@@ -73,6 +73,16 @@ def design(d):
     def node(n,depth):
         nonlocal count
         count+=1;require(count<=48 and depth<=6,'Layout complexity exceeded')
+        if n.get('type')=='tool':
+            keys(n,{'type','tool','variant'})
+            tools = {'notepad':'note','memories':'photos','mini-calendar':'calendar','up-next':'calendar',
+                     'time-between':'calendar','screen-time-today':'activity',
+                     **dict.fromkeys(('checklist','counting-down','quick-timer','next-alarm','favorite-people',
+                                      'saved-places','continue-reading','their-time','last-done'))}
+            require(depth == 0 and n.get('tool') in tools and n.get('variant') in ('a','b','c'),'Invalid tool')
+            source=tools[n['tool']]
+            require(source is None or source in sources,'Missing tool source')
+            return
         keys(n,{'type','children','flex','text','binding','size','weight','color','source','asset','action','align'})
         kind=n.get('type')
         require(kind in ('row','column','text','spacer','chart','ring','image'),'Invalid node')
@@ -111,10 +121,11 @@ def main():
         string(e.get('name'),64);string(e.get('description'),160)
         for k,hi in [('version',1000000),('minRenderer',1000)]:
             number(e.get(k),1,hi);require(e[k]==int(e[k]),'Noninteger version')
-        require(e['minRenderer']==1,'Collection must support renderer 1')
+        require(e['minRenderer'] in (1,2),'Unknown renderer')
         p,b=asset(e.get('design'),24*1024)
         require(p.suffix=='.json' and p.parent.name==e['id'],'Design path/ID mismatch')
         d=json.loads(b);require(d.get('id')==e['id'],'Design ID mismatch')
+        require(e['minRenderer'] >= (2 if d['layout']['type']=='tool' else 1),'Incorrect minimum renderer')
         total=design(d)+len(b);require(total<=6*1024*1024,'Design budget exceeded')
         if 'preview' in e:
             p,b=asset(e['preview'],512*1024);image(p,b)
